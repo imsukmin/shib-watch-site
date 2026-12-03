@@ -1,0 +1,239 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+<meta name="theme-color" content="#0b1020" />
+<title>가상자산 과세 2029년으로 2년 유예 (네 번째) · 사건 자세히</title>
+<link rel="stylesheet" crossorigin href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/static/pretendard.min.css" />
+<style>
+
+  :root {
+    --bg: #0b1020;
+    --bg2: #121933;
+    --card: #161e3a;
+    --card2: #1c2648;
+    --border: rgba(255,255,255,0.08);
+    --text: #e8ecf7;
+    --muted: #8b95b5;
+    --accent: #f39c12;
+    --link: #9db4ff;
+    --shib: #ff7a9a;
+    --btc: #f39c12;
+    --down: #e74c3c;
+    --up: #2ecc71;
+    --chip: #243056;
+    --radius: 14px;
+    --shadow: 0 8px 24px rgba(0,0,0,0.28);
+    --font: "Pretendard", "Apple SD Gothic Neo", "Noto Sans KR", system-ui, -apple-system, sans-serif;
+  }
+  * { box-sizing: border-box; }
+  html, body { margin: 0; padding: 0; background: var(--bg); color: var(--text); font-family: var(--font); }
+  body { min-height: 100vh; line-height: 1.55; }
+  a { color: var(--link); text-decoration: none; }
+  a:hover { text-decoration: underline; }
+  .wrap { max-width: 720px; margin: 0 auto; padding: 16px 14px 48px; }
+  .hero {
+    background: linear-gradient(145deg, #182044 0%, #10162d 60%, #0d1328 100%);
+    border: 1px solid var(--border);
+    border-radius: 18px;
+    padding: 18px 16px 16px;
+    box-shadow: var(--shadow);
+    margin-bottom: 14px;
+  }
+  .hero h1 {
+    margin: 8px 0 6px;
+    font-size: 1.28rem;
+    letter-spacing: -0.02em;
+    font-weight: 750;
+    line-height: 1.35;
+  }
+  .hero .sub { color: var(--muted); font-size: 0.86rem; margin: 0 0 12px; }
+  .nav-links {
+    display: flex; flex-wrap: wrap; gap: 8px;
+    position: sticky; top: 0; z-index: 40;
+    background: rgba(13,19,40,0.94);
+    backdrop-filter: blur(10px);
+    -webkit-backdrop-filter: blur(10px);
+    padding: 8px 2px;
+    margin: 0 -2px;
+    border-radius: 12px;
+  }
+  .nav-links a {
+    display: inline-flex; align-items: center; gap: 6px;
+    background: var(--chip); color: var(--text);
+    border: 1px solid var(--border);
+    border-radius: 999px; padding: 7px 12px;
+    font-size: 0.82rem; font-weight: 600;
+    text-decoration: none;
+  }
+  .nav-links a.btc { border-color: rgba(243,156,18,0.35); color: #ffc56a; }
+  .nav-links a.shib { border-color: rgba(255,122,154,0.4); color: #ffb0c4; }
+  .chip {
+    display: inline-block; font-size: 0.75rem; font-weight: 700;
+    padding: 2px 7px; border-radius: 999px; background: var(--chip); color: #c7d0ee;
+  }
+  .chip.geo { background: rgba(231,76,60,0.18); color: #ff9b91; }
+  .chip.fed, .chip.macro { background: rgba(52,152,219,0.18); color: #8fd0ff; }
+  .chip.crypto, .chip.exchange { background: rgba(155,89,186,0.18); color: #d5a8ff; }
+  .chip.policy, .chip.etf_reg { background: rgba(26,188,156,0.18); color: #7ff0d6; }
+  .chip.markets, .chip.equity { background: rgba(243,156,18,0.18); color: #ffd28a; }
+  .chip.burn_supply, .chip.ecosystem { background: rgba(255,122,154,0.18); color: #ffb0c4; }
+  .chip.covid { background: rgba(46,204,113,0.18); color: #8dffb8; }
+  .chip.btctag { background: rgba(243,156,18,0.22); color: #ffd28a; }
+  .chip.shibtag { background: rgba(255,122,154,0.22); color: #ffb0c4; }
+  .chip.sev-high { background: rgba(243,156,18,0.2); color: #ffd28a; }
+  .chip.sev-mid { background: rgba(139,149,181,0.22); color: #c7d0ee; }
+  .chip.sev-low { background: rgba(139,149,181,0.14); color: #8b95b5; }
+  .meta-row { display: flex; flex-wrap: wrap; gap: 6px; align-items: center; margin-bottom: 4px; }
+  .card {
+    background: var(--card);
+    border: 1px solid var(--border);
+    border-radius: var(--radius);
+    padding: 16px 14px;
+    box-shadow: var(--shadow);
+    margin-bottom: 12px;
+  }
+  .card.takeaway {
+    border: 1px solid rgba(243,156,18,0.35);
+    border-left: 4px solid var(--accent);
+    background: linear-gradient(145deg, #1a2748 0%, #161e3a 100%);
+  }
+  .card.takeaway .section-label { color: #ffd28a; }
+  .card.demoted {
+    padding: 12px;
+    box-shadow: none;
+    background: var(--bg2);
+    opacity: 0.92;
+  }
+  .card.demoted .section-label { font-size: 0.7rem; margin-bottom: 6px; }
+  .section-label {
+    color: var(--muted); font-size: 0.78rem; font-weight: 700;
+    margin: 0 0 8px;
+  }
+  .article-body h2 {
+    margin: 18px 0 8px; font-size: 1.02rem; font-weight: 720;
+    color: #ffd28a;
+  }
+  .article-body h2:first-child { margin-top: 0; }
+  .article-body p {
+    margin: 0 0 12px; color: var(--text); font-size: 0.92rem;
+  }
+  .article-body p:last-child { margin-bottom: 0; }
+  .phases { margin: 0; padding: 0; list-style: none; }
+  .phases li {
+    border-left: 2px solid rgba(243,156,18,0.35);
+    padding: 6px 0 6px 12px; margin-bottom: 6px;
+  }
+  .phases .pdate { color: var(--muted); font-size: 0.75rem; font-weight: 650; }
+  .phases .ptitle { font-weight: 700; font-size: 0.88rem; margin: 2px 0; }
+  .phases .pnote { color: var(--muted); font-size: 0.8rem; }
+  .sources { list-style: none; margin: 0; padding: 0; }
+  .sources li {
+    margin-bottom: 8px; padding: 10px 12px;
+    background: var(--card2); border-radius: 10px;
+    border: 1px solid var(--border);
+  }
+  .sources a { font-weight: 650; font-size: 0.88rem; word-break: break-word; }
+  .sources .url {
+    display: block; color: var(--muted); font-size: 0.72rem;
+    margin-top: 4px; word-break: break-all;
+  }
+  .sources .why { display: block; color: var(--muted); font-size: 0.78rem; margin-top: 4px; }
+  .footer {
+    margin-top: 22px; padding: 12px; color: var(--muted); font-size: 0.72rem;
+    border-top: 1px solid var(--border); text-align: center;
+  }
+  .footer a { color: var(--muted); }
+  .learn-list { margin: 0; padding: 0 0 0 18px; }
+  .learn-list li { margin-bottom: 8px; font-size: 0.9rem; color: var(--text); }
+  .learn-again {
+    margin-top: 12px; padding-top: 10px;
+    border-top: 1px solid var(--border);
+    color: var(--muted); font-size: 0.85rem;
+  }
+  .learn-again strong { color: #ffd28a; font-weight: 700; }
+  .similar-list { list-style: none; margin: 0; padding: 0; }
+  .similar-list li {
+    margin-bottom: 8px; padding: 10px 12px;
+    background: var(--card2); border-radius: 10px;
+    border: 1px solid var(--border);
+  }
+  .similar-list a { font-weight: 650; font-size: 0.88rem; }
+  .similar-list .sdate { color: var(--muted); font-size: 0.75rem; font-weight: 650; margin-bottom: 2px; }
+  .angle-inline {
+    margin-top: 12px; padding-top: 10px;
+    border-top: 1px solid var(--border);
+  }
+  .angle-inline .alabel {
+    color: #ffd28a; font-size: 0.78rem; font-weight: 700; margin: 8px 0 2px;
+  }
+  .angle-inline p { margin: 0 0 6px; font-size: 0.88rem; color: var(--text); }
+  .angle-block {
+    margin-bottom: 10px; padding: 10px 12px;
+    background: var(--card2); border-radius: 10px;
+    border: 1px solid var(--border);
+  }
+  .angle-block .alabel {
+    color: #ffd28a; font-size: 0.78rem; font-weight: 700; margin-bottom: 4px;
+  }
+  .angle-block p { margin: 0; font-size: 0.88rem; color: var(--text); }
+
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header class="hero">
+    <div class="meta-row">
+      <span class="chip btctag">BTC</span>
+      <span class="chip policy">정책</span>
+      <span class="chip">2026-12-02</span>
+      <span class="chip sev-mid">중요도 중간</span>
+    </div>
+    <h1>가상자산 과세 2029년으로 2년 유예 (네 번째)</h1>
+    <p class="sub">2026년 12월 2일 밤, 국회 본회의가 소득세법 일부개정법률안(대안, 의안번호 2223414)을 원안 가결해 가상자산 소득 과세 시행일을 2027년 1월 1일에서 2029년 1월 1일로 2년 유예했다. 한국은 단원제라 이것이 입법부 통과다. 표결은 재석 253인 중 찬성 142, 반대 97, 기권 14. 과세가 시작되는 2029년부터는 연 250만 원 기본공제를 유지한 채, 양도·대여 소득(필요경비·이월결손금·기본공제 후)에 소득세 20%와 지방소득세를 합쳐 22%를 적용하고, 한 해 순손실은 다음 과세기간부터 3년간 가상자산 소득에서 공제할 수 있다. 2020년 도입 이후 네 번째 유예다. 12월 3일 아침 국회 공개 API 기준으로는 정부 이송·대통령 공포가 아직 기록되지 않았다.</p>
+    <nav class="nav-links" aria-label="페이지 이동">
+      <a href="../index.html">대시보드</a>
+      <a class="btc" href="../chart.html">BTC 차트</a>
+      <a class="shib" href="../shib.html">SHIB 비교</a>
+    </nav>
+  </header>
+
+
+  <article class="card article-body">
+    <div class="section-label">자세히 읽기</div>
+    <h2>배경</h2>
+<p>가상자산 소득 과세는 2020년 소득세법 개정으로 도입돼 원래 2022년부터 시행할 예정이었습니다. 제도 미비 등을 이유로 2023년, 2025년, 2027년으로 세 차례 미뤄졌고, 2027년 1월 1일 시행이 예정된 상태였습니다. 정부는 11월 5일 2년 유예 방침을 밝힌 바 있고, 업계는 기본공제 상향과 더 긴 손실 이월을 요구했습니다.</p>
+<h2>무슨 일</h2>
+<p>2026년 12월 2일 국회 본회의(제439회 정기회 제14차)에서 재정경제기획위원장이 제안한 소득세법 일부개정법률안(대안, 의안번호 2223414)이 원안 가결됐습니다. 한국은 단원제라, 본회의 통과가 입법부 최종 의결입니다. 국회 공개 API 기준 표결은 재석 253인, 찬성 142인, 반대 97인, 기권 14인입니다. 상임위인 재정경제기획위원회는 11월 30일 예산 부수법안 심사 기한에 이 대안을 의결한 뒤 본회의로 넘겼습니다.</p>
+<p>개정안에 따라 가상자산 소득 과세 시행일은 2027년 1월 1일에서 2029년 1월 1일로 2년 미뤄집니다. 과세 틀 자체는 유지됩니다. 양도·대여로 얻은 소득에서 필요경비와 기본공제 연 250만 원을 뺀 금액에, 2029년부터 소득세 20%와 지방소득세를 합쳐 22%를 매깁니다. 업계가 원했던 기본공제 5,000만 원 상향은 반영되지 않았습니다. 대신 2029년부터 한 해 순손실을 신고하면 다음 과세기간부터 3년간 가상자산 소득에서 공제할 수 있습니다. 과세 준비용으로 가명 처리한 거래 자료는 2027~2028년 거래분에 대해 제출하도록 하는 내용도 담겼습니다.</p>
+<p>12월 3일 아침 국회 공개 API에는 정부 이송일과 대통령 공포일이 아직 비어 있습니다. 법률로서의 효력은 공포 뒤에 발생합니다.</p>
+<h2>시장·가격에 미친 영향</h2>
+<p>이번 마커는 가격 급변보다 한국 투자자·국내 거래소에 영향을 주는 세제 일정입니다. 가결 시각(저녁 9시 27분 속보) 전후 바이낸스 비트코인은 약 6만 달러 부근이었고, 다음 날 아침 9시 30분에는 약 $59,240이었습니다. 세금 유예만으로 가격이 움직였다고 단정하지는 않습니다. 국내 거래소 고객의 해외 이탈 우려가 줄어들 수 있다는 평가와, 시장 침체 속에 유예만으로 투자 심리가 바로 살아나기는 어렵다는 평가가 함께 나왔습니다.</p>
+  </article>
+
+  <section class="card takeaway">
+    <div class="section-label">이 사건에서 배울 점</div>
+    <ul class="learn-list"><li>한국은 단원제입니다. 국회 본회의 가결이 입법부 통과이고, 상임위 의결만으로 끝난 것이 아닙니다. 다만 법률 효력은 대통령 공포 뒤에 생깁니다.</li><li>‘22% 세금’은 소득세 20%에 지방소득세를 더한 흔히 쓰는 합산 세율입니다. 기본공제 250만 원은 그대로이고, 5,000만 원으로 올리자는 요구는 반영되지 않았습니다.</li><li>시행일은 2029년 1월 1일입니다. ‘2029년 말까지 유예’처럼 끝나는 시점을 달리 적은 보도와 섞이지 않도록 날짜를 확인하세요. 이번이 2020년 도입 이후 네 번째 유예입니다.</li><li>2029년부터 3년 손실 이월공제가 새로 들어갑니다. 한 해 손실을 그다음 가상자산 소득에서 최대 3년간 빼는 제도이지, 세율이 바뀌는 것은 아닙니다.</li></ul>
+    <div class="learn-again"><strong>비슷한 일이 또 오면</strong> 한국 가상자산 세금 뉴스가 나오면, ① 본회의 의결인지 상임위만인지, ② 시행일이 정확히 언제인지, ③ 세율·기본공제·손실 이월이 어떻게 바뀌는지, ④ 대통령 공포가 됐는지를 차례로 확인하세요.</div>
+    <div class="angle-inline"><div class="section-label" style="margin-top:4px;">여러 각도로 보기</div><div class="alabel">가격 · 시장 분위기</div><p>가결 전후 비트코인은 약 6만 달러 부근이었습니다. 세금 일정 뉴스로 가격이 바로 움직였다고 단정하지 말고, 시행 시기와 공제 조건을 먼저 보세요.</p><div class="alabel">뉴스 · 규제</div><p>의안번호 2223414, 본회의 원안가결, 표결(찬성 142·반대 97·기권 14)과 시행일 2029년 1월 1일을 공식 기록·통신 보도로 확인하세요. 정부 이송·공포는 별도입니다.</p><div class="alabel">직접 이슈 vs 간접 영향</div><p>한국 거주자의 가상자산 소득 과세 일정입니다. 특정 코인만의 법은 아닙니다. 업비트 등 국내 거래소를 쓰는 투자자와 SHIB·BTC 모두에 세제 환경으로 영향을 줄 수 있습니다.</p></div>
+  </section>
+
+  <section class="card">
+    <div class="section-label">그때와 지금 · 비슷한 사건과의 차이</div>
+    <p style="margin:0;font-size:0.9rem;">가상자산 과세는 2020년 법 개정 이후 2022년 시행 예정이었으나 2023년, 2025년, 2027년으로 세 차례 미뤄졌습니다. 이번 12월 2일 본회의 의결은 그 네 번째 유예로, 시행일을 2029년 1월 1일로 옮기고 3년 손실 이월공제를 더했습니다. 이 사이트에는 이전 유예 때의 별도 마커는 없습니다.</p>
+  </section>
+
+
+  <section class="card demoted">
+    <div class="section-label">출처 · 더 읽어볼 자료</div>
+    <ul class="sources"><li><a href="https://likms.assembly.go.kr/bill/billDetail.do?billId=PRC_947B313C51A749D7A6E736ABB483DD" target="_blank" rel="noopener noreferrer">국회 의안정보시스템 — [2223414] 소득세법 일부개정법률안(대안)</a><span class="why">의안 번호, 제안자, 본회의 의결 결과를 국회 시스템에서 확인하는 주소입니다.</span><span class="url">https://likms.assembly.go.kr/bill/billDetail.do?billId=PRC_947B313C51A749D7A6E736ABB483DD</span></li><li><a href="https://opinion.lawmaking.go.kr/gcom/nsmLmSts/out/2223414/detailRP" target="_blank" rel="noopener noreferrer">국민참여입법센터 — 소득세법 일부개정법률안(대안) 상세</a><span class="why">본회의 원안가결 일자와 제안 이유·주요 내용을 볼 수 있습니다.</span><span class="url">https://opinion.lawmaking.go.kr/gcom/nsmLmSts/out/2223414/detailRP</span></li><li><a href="https://www.yna.co.kr/view/AKR20261202191500002" target="_blank" rel="noopener noreferrer">연합뉴스 — 코인 과세 2년 유예…국내 거래소 고객 이탈 우려 덜어</a><span class="why">22%(지방소득세 포함), 기본공제 250만 원, 3년 이월공제와 네 번째 유예 경위가 정리돼 있습니다.</span><span class="url">https://www.yna.co.kr/view/AKR20261202191500002</span></li><li><a href="https://open.assembly.go.kr/portal/openapi/nwbpacrgavhjryiph?AGE=22&amp;BILL_NO=2223414&amp;Type=json" target="_blank" rel="noopener noreferrer">국회 공개데이터 — 소득세법 일부개정법률안(대안) 2223414 본회의 원안가결 (2026-12-02)</a><span class="url">https://open.assembly.go.kr/portal/openapi/nwbpacrgavhjryiph?AGE=22&amp;BILL_NO=2223414&amp;Type=json</span></li><li><a href="https://www.yna.co.kr/view/AKR20261202184651001" target="_blank" rel="noopener noreferrer">연합뉴스 — 미래대응기금 신설·실거주 1주택 종부세 공제 14억…국회 통과(종합) (2026-12-02 23:17)</a><span class="url">https://www.yna.co.kr/view/AKR20261202184651001</span></li><li><a href="https://www.yna.co.kr/view/AKR20261202188600001" target="_blank" rel="noopener noreferrer">연합뉴스 — [속보] &#x27;가상자산 소득 과세 2년 유예&#x27; 소득세법, 본회의 통과 (2026-12-02 21:27)</a><span class="url">https://www.yna.co.kr/view/AKR20261202188600001</span></li><li><a href="https://en.fnnews.com/news/202612022307529318" target="_blank" rel="noopener noreferrer">Financial News — South Korea Delays Crypto Tax Until 2029 for Fourth Time (2026-12-02)</a><span class="url">https://en.fnnews.com/news/202612022307529318</span></li></ul>
+  </section>
+
+  <footer class="footer">
+    숫자·날짜·주장은 위 출처와 바이낸스 공개 가격 CSV에만 기반합니다. 출처에 없는 내용은 적지 않았습니다. 투자 조언이 아닙니다.
+    <div style="margin-top:8px;"><a href="https://github.com/imsukmin/shib-watch-site" target="_blank" rel="noopener">GitHub</a></div>
+  </footer>
+</div>
+</body>
+</html>
