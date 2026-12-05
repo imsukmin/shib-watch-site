@@ -1,9 +1,9 @@
 {
-  "generated_at_kst": "2026-12-04 09:39",
+  "generated_at_kst": "2026-12-05 09:21",
   "timezone_note": "Event dates are calendar dates as reported (mostly US/ME/Asia news days). Chart overlays use UTC midnight of start/end unless noted. Prices come only from Binance klines CSV — never invented.",
   "data_choice": "Chart uses daily (1d) candles for 2017-08-17 → 2026-09-27 (~3.3k points) with rangeslider. Full-span hourly (~75k) would make Plotly HTML too heavy; hourly CSV kept for recent 1y (btc_usdt_1h_recent.csv) and original 2026 window (btc_usdt_1h.csv).",
   "hormuz_blockade_verdict": "NO single official 'Hormuz permanently sealed to all shipping' event; YES severe multi-month disruption from 2026-02-28 with Iranian transit warnings/attacks and a US naval blockade of Iranian ports. Traffic fell from ~125/day prewar to single digits at times in September 2026.",
-  "event_count": 128,
+  "event_count": 129,
   "events": [
     {
       "id": "bitcoin-whitepaper-2008",
@@ -7051,9 +7051,10 @@
         "spx-correction-nvda-sec-nov-2026",
         "btc-55k-low-nov-2026",
         "spx-sixth-day-btc-62k-nov-2026",
-        "us-equity-ai-selloff-nov-2026"
+        "us-equity-ai-selloff-nov-2026",
+        "nasdaq-selloff-nvda-10q-delay-dec-2026"
       ],
-      "then_vs_now_ko": "11월 12일 마커는 젠슨 황의 즉시 사임과 그날 저녁 비트코인 $72,000 하회까지입니다. 11월 20일 마커는 S&P 500 조정 진입과 엔비디아 종가 −14.01%($125.53), SEC 회계 조사 보도까지입니다. 이번 11월 23일은 이사회가 황을 복귀시킨 발표가 나온 날로, 정규장 종가는 $165.05(+31.48%)였습니다. 비트코인은 발표 직후 $64,603까지 올랐다가 다음 날 아침에는 다시 $61,200 부근이었습니다. 사임과 복귀, 금요일 급락과 월요일 반등을 같은 날의 숫자로 섞지 않고 날짜를 나눠 보았습니다.",
+      "then_vs_now_ko": "11월 12일 마커는 젠슨 황의 즉시 사임과 그날 저녁 비트코인 $72,000 하회까지입니다. 11월 20일 마커는 S&P 500 조정 진입과 엔비디아 종가 −14.01%($125.53), SEC 회계 조사 보도까지입니다. 이번 11월 23일은 이사회가 황을 복귀시킨 발표가 나온 날로, 정규장 종가는 $165.05(+31.48%)였습니다. 비트코인은 발표 직후 $64,603까지 올랐다가 다음 날 아침에는 다시 $61,200 부근이었습니다. 사임과 복귀, 금요일 급락과 월요일 반등을 같은 날의 숫자로 섞지 않고 날짜를 나눠 보았습니다. 복귀일 종가 $165.05는 12월 4일(미국 시간) 10-Q 제출 지연 보도와 공시 속에 $138.81(약 −15.9%)까지 되밀렸고, 그 구간은 별도 마커로 적어 두었습니다.",
       "angles_ko": {
         "price_market": "NVDA 정규장 종가 $165.05(+31.48%, 전일 $125.53), 고점 $171.50. S&P 500 +4.73%에 7,237.17, 나스닥 +6.51%에 24,089.56, 다우 +1,447.98포인트에 49,595.31. 바이낸스 BTC는 22:54 종가 $61,126→23:27 고점 $64,603(약 +5.7%), 24일 09:30 종가 $61,176. SHIB 같은 시각 0.00000362→고점 0.00000386, 09:30 종가 0.00000367. 업비트 고점 0.00523원(23:25).",
         "news_reg": "공식 발표와 8-K로 복귀가 확인됩니다. 결정일은 22일, 발표·제출은 23일 22:57(한국 시간)입니다. 트럼프 대통령은 이사회 결정을 환영하고 설득했다고 했습니다. 같은 날 CFTC 직원 안내는 비트코인·이더를 일부 재무 재원으로 볼 수 있다는 내용이며, 새 규칙이 아닙니다.",
@@ -7301,6 +7302,103 @@
           "title": "NIST IR 8547 — Transition to Post-Quantum Cryptography Standards",
           "url": "https://nvlpubs.nist.gov/nistpubs/ir/2026/NIST.IR.8547.pdf",
           "why_ko": "2030년 이후 폐기, 2035년 이후 표준상 사용 불허라는 기존 일정을 원문에서 확인할 수 있습니다."
+        }
+      ],
+      "pre_chart": null
+    },
+    {
+      "id": "nasdaq-selloff-nvda-10q-delay-dec-2026",
+      "title_ko": "나스닥 −2.4% · 엔비디아 10-Q 지연(‘중대한 취약점’), NVDA −7.8%",
+      "title_en": "Nasdaq −2.4% as Nvidia delays 10-Q citing 'material weaknesses' (NVDA −7.8%)",
+      "start": "2026-12-04",
+      "end": "2026-12-04",
+      "category": "equity",
+      "severity": 4,
+      "summary_ko": "미국 시간 12월 4일(금, 한국 시간 4일 23:30~5일 06:00 정규장) 나스닥 종합이 −2.37%(−586.24포인트)에 24,186.78, S&P 500이 −1.47%에 7,297.07, 다우가 −0.77%에 50,760.79로 마감했다. 엔비디아는 분기보고서(10-Q) 제출이 늦어진다는 세마포 보도 뒤 −7.8%에 $138.81로, 11월 23일 CEO 복귀일 종가 $165.05 대비 약 −15.9%다. 장 마감 뒤 엔비디아는 제출 지연을 공시하며 이사회의 젠슨 황 조사와 관련해 재무보고 내부통제에 ‘중대한 취약점(material weaknesses)’을 확인했다고 밝혔다(CNBC는 수요일, 즉 12월 9일까지 제출 예정이라고 전함). 같은 날 11월 비농업 고용은 6천 명 감소(다우존스 예상 +8만 6천 명)였고, WSJ의 ‘오픈AI 4분기 내부 매출 목표 미달’ 보도로 AMD 약 −8%, 인텔 −7% 이상, 코어위브 −12%, 네비우스 약 −11.5%가 함께 밀렸다. 같은 정규장 구간 바이낸스 비트코인은 $51,849에서 $48,792(약 −5.9%)로, 05:31 저점 $47,500이었다.",
+      "sources": [
+        {
+          "title": "MarketWatch — U.S. stocks slide as OpenAI revenue, Nvidia controversy weigh (Dec 4, 2026, 4:19 p.m. ET; Nasdaq 24,186.78, S&P 7,297.07, Dow 50,760.79, NVDA $138.81)",
+          "url": "https://www.marketwatch.com/story/u-s-stocks-slide-as-openai-revenue-nvidia-controversy-weigh-be063cec"
+        },
+        {
+          "title": "CNBC — Stock market news for Dec. 4, 2026 (closing levels; payrolls −6,000 vs Dow Jones est. +86,000)",
+          "url": "https://www.cnbc.com/2026/12/03/stock-market-today-live-updates.html"
+        },
+        {
+          "title": "AP — How major US stock indexes fared Friday 12/4/2026",
+          "url": "https://apnews.com/article/stocks-dow-nasdaq-wall-street-3bc4ddd96bd53fd0f3b81dafae86ad06"
+        },
+        {
+          "title": "CNBC — Nvidia delays 10-Q report, investigates ex-sales chief for relationship with customer (Dec 4, 2026, 4:50 p.m. ET)",
+          "url": "https://www.cnbc.com/2026/12/04/nvidia-says-quarterly-earnings-filing-will-be-delayed.html"
+        },
+        {
+          "title": "Axios — Nvidia acknowledges 'material weaknesses in its internal control over financial reporting' (Dec 4, 2026)",
+          "url": "https://www.axios.com/2026/12/04/nvidia-jensen-huang-scandal-10q"
+        },
+        {
+          "title": "BBC — Nvidia shares tumble and US markets slide on ongoing AI concerns (Dec 4, 2026; AMD −8%, Intel −7%+, CoreWeave −12%+, Nebius ~−11.5%)",
+          "url": "https://www.bbc.com/news/articles/cqgm340l8x41o"
+        },
+        {
+          "title": "Reuters via Yahoo Finance — Wall Street records sharp drop as Nvidia sparks fresh AI worries (Dec 4, 2026, 4:32 p.m. ET)",
+          "url": "https://finance.yahoo.com/technology/ai/articles/wall-st-futures-retreat-openai-103740450.html"
+        },
+        {
+          "title": "WSJ on X — 'Nvidia has delayed its quarterly report due to … material weaknesses' (2026-12-05 07:05 KST)",
+          "url": "https://x.com/WSJ/status/2128973991758954894"
+        },
+        {
+          "title": "WSJ on X — 'The U.S. lost 6,000 jobs in November' (2026-12-04 22:37 KST)",
+          "url": "https://x.com/WSJ/status/2128846260710867330"
+        },
+        {
+          "title": "Binance public API — BTCUSDT/SHIBUSDT 1m klines, 2026-12-04 18:00 ~ 12-05 09:19 KST (fetched 2026-12-05 09:21 KST)",
+          "url": "https://data-api.binance.vision/api/v3/klines?symbol=BTCUSDT&interval=1m"
+        }
+      ],
+      "phases": [],
+      "body_ko": "배경\n젠슨 황은 11월 12일 엔비디아 CEO에서 사임했다가 11월 23일 이사회 결정으로 복귀했습니다(각각 별도 마커). 그 사이 11월 20일에는 SEC 회계 조사 보도로 엔비디아가 −14.01% 내렸고, 복귀일에는 +31.48% 올라 $165.05로 마감했습니다. 엔비디아는 11월 17일 3분기 실적을 발표했지만, 보통 실적 발표일에 함께 내던 분기보고서(10-Q)는 아직 내지 않은 상태였습니다. 황은 이번 주 이틀 동안 의회 청문회에 섰고, 12월 3일(미국 시간) 상원 은행위원회에서 사생활 관련 질문에 답했습니다.\n\n무슨 일\n미국 시간 12월 4일(금), 온라인 매체 세마포가 엔비디아의 10-Q 제출이 늦어질 것이라고 보도했고, 전날 밤 WSJ는 오픈AI가 4분기 내부 매출 목표에 못 미치고 있다고 보도했습니다. 같은 날 아침(한국 시간 4일 22:30) 발표된 11월 비농업 고용은 6천 명 감소로, 다우존스 조사 예상치(+8만 6천 명)를 크게 밑돌았습니다. 실업률은 4.0%로 오히려 내려갔습니다(예상 4.1%).\n\n장 마감 뒤 엔비디아는 SEC 공시로 기한(동부 오후 5시 30분) 안에 10-Q를 내지 못한다고 밝혔습니다. 이사회가 11월 8일 시작한 젠슨 황 조사(전 메가스피드 임원과의 관계가 미국 법이나 회사 규정을 어겼는지)와, 전 부사장 아제이 푸리와 슈퍼마이크로 전 영업 임원의 관계, 수출통제 위반 여부까지 살펴보고 있다고 적었습니다. 또 재무보고 내부통제에 ‘중대한 취약점(material weaknesses)’이 있다고 인정했는데, 고위 경영진이 사내 규정대로 관계를 보고하지 않았고 관련 내부 신고가 적절히 상부로 올라가지 않았다는 내용입니다. 대만에서의 통제 대상 제품 출하와 이번 주 청문회 이후 공시 내용도 다시 검토한다고 했습니다. CNBC는 엔비디아가 수요일(12월 9일)까지 제출할 것으로 보인다고 전했고, 이는 미국 공시 규정상 기한 연장(10-Q는 5일) 범위입니다. CNBC에 따르면 엔비디아가 분기보고서를 제때 내지 못한 것은 2006년 9월 이후 처음입니다.\n\n시장·가격에 미친 영향\n정규장 종가 기준 나스닥 종합은 −2.37%(−586.24포인트) 24,186.78, S&P 500은 −1.47%(−108.91포인트) 7,297.07, 다우는 −0.77%(−396.08포인트) 50,760.79였습니다. 엔비디아는 −7.8%에 $138.81로, 11월 23일 복귀일 종가 $165.05 대비 약 −15.9%입니다. 시간외에서도 약 1% 더 내렸습니다. BBC에 따르면 AMD는 약 −8%, 인텔은 −7% 이상, 데이터센터 임대 기업 코어위브는 −12% 이상, 네비우스는 약 −11.5%였고, 로이터는 오라클 −9.5%, 필라델피아 반도체지수 −6.4%를 전했습니다. 주간으로는 S&P 500과 다우가 거의 보합, 나스닥은 +0.2%였습니다. 고용 부진으로 다음 주 연준 회의 이후의 추가 금리 인상 기대는 줄었다고 로이터는 적었습니다. BBC는 같은 날 아시아에서 닛케이 225 −2.7%, 코스피 −5%로 마감했다고 전했습니다.\n\n바이낸스 1분봉 기준 비트코인은 고용 지표가 나온 한국 시간 4일 22:30에 $52,762까지 올랐다가, 정규장 시작(23:30) $51,849에서 마감(5일 06:00) $48,792로 약 −5.9% 밀렸습니다. 5일 03:00에 처음 $50,000 아래(저점 $49,800)로 내려갔고, 정규장 중 저점은 05:31 $47,500입니다. 같은 구간 SHIB는 0.00000344에서 0.00000332(약 −3.5%), 저점은 05:31 0.00000324였습니다.\n\n미국 장이 끝난 뒤에는 하락이 더 커졌습니다. 비트코인은 07:40부터 빠르게 밀려 07:49에 $45,000 아래로, 08:09에 $42,000까지 내려갔습니다(06:00 시가 $48,787 대비 약 −13.9%, 22:30 고점 대비 약 −20.4%). SHIB도 같은 08:09에 0.00000270까지 내려 상장 이후 최저를 다시 경신했습니다. 09:19 기준 비트코인은 약 $45,098로 일부 되돌렸습니다. 이 마감 이후 급락은 레버리지 롱 청산과 양자·AI 암호 우려가 함께 거론되며, 미국 증시 하락만의 결과로 단정할 수 없어 이 마커에서는 시각과 가격만 적었습니다.",
+      "learn_points_ko": [
+        "10-Q 지연 자체는 실적 숫자가 바뀌었다는 뜻이 아닙니다. 다만 ‘중대한 취약점’은 회사가 스스로 내부통제가 제대로 작동하지 않았다고 인정한 표현이라, 제출일과 정정 여부를 따로 확인할 필요가 있습니다.",
+        "같은 날 하락 이유가 여러 개(엔비디아 공시 지연 보도, 오픈AI 매출 목표 보도, 고용 지표)일 때는 발표·보도 시각을 나눠 보세요. 엔비디아의 공식 지연 공시는 장 마감 뒤(한국 시간 5일 아침)였고, 장중 하락은 그 전 보도에 반응한 것입니다.",
+        "고용 지표가 약하면 금리 인상 우려가 줄어 증시에 좋을 수도 있지만, 이날은 AI 관련주 하락이 더 컸습니다. 같은 지표가 날마다 다르게 해석될 수 있습니다.",
+        "비트코인의 큰 하락은 미국 정규장이 끝난 뒤(한국 시간 5일 07:40~08:09)에 나왔습니다. 증시 하락과 같은 날이라도 시각이 다르면 원인을 하나로 묶지 않는 편이 안전합니다."
+      ],
+      "learn_if_again_ko": "대형 기업의 공시 지연 소식이 돌면 ① 회사 공시(SEC 제출 문서)에서 지연 사유와 예상 제출일, ② ‘중대한 취약점’ 같은 표현이 있는지, ③ 지수·개별 종목 종가를 공식 집계로, ④ 같은 시간대 바이낸스 1분봉을 정규장(한국 시간 23:30~06:00, 겨울 기준)과 장 마감 이후로 나눠 차례로 확인하세요.",
+      "similar_event_ids": [
+        "nvidia-ceo-resignation-nov-2026",
+        "nvidia-ceo-reinstated-nov-2026",
+        "spx-correction-nvda-sec-nov-2026",
+        "us-equity-ai-selloff-nov-2026",
+        "btc-quantum-ai-crypto-selloff-dec-2026"
+      ],
+      "then_vs_now_ko": "11월 12일은 젠슨 황의 사임, 11월 20일은 SEC 회계 조사 보도와 엔비디아 −14.01%·S&P 500 조정 진입, 11월 23일은 황의 복귀와 +31.48%였습니다. 이번 12월 4일은 회사가 직접 내부통제의 ‘중대한 취약점’을 인정하고 10-Q를 제때 내지 못한 날로, 보도·인사 문제에서 공시·회계 신뢰 문제로 한 단계 넘어갔다는 점이 다릅니다. 지수 하락 폭은 11월 5일(나스닥 −5.5%)이나 11월 20일(나스닥 −5.28%)보다 작았습니다. 비트코인은 12월 3일 양자·AI 암호 우려 급락($50,855) 뒤 다시 밀려, 미국 장 마감 뒤 $42,000까지 내려갔습니다.",
+      "angles_ko": {
+        "price_market": "나스닥 −2.37%(24,186.78), S&P 500 −1.47%(7,297.07), 다우 −0.77%(50,760.79), 엔비디아 −7.8%($138.81). 바이낸스 BTC 정규장 $51,849 → $48,792(약 −5.9%, 저점 05:31 $47,500), 장 마감 뒤 08:09 $42,000. SHIB 정규장 약 −3.5%, 08:09 0.00000270(상장 이후 최저).",
+        "news_reg": "엔비디아 10-Q 지연 공시(재무보고 내부통제 ‘중대한 취약점’, 이사회 독립 조사, 수출통제 검토), 세마포의 지연 보도, WSJ의 오픈AI 매출 목표 미달 보도(오픈AI 확인 없음), 11월 고용 −6천 명. 제출 예정일(12월 9일 전후)과 이후 정정 여부를 공시로 확인하세요.",
+        "shib_vs_btc_macro": "시바 단독 소식은 없습니다. 미국 기술주 약세와 같은 정규장 구간에 SHIB는 비트코인보다 덜 밀렸고(약 −3.5% 대 −5.9%), 장 마감 뒤 비트코인 급락 때 함께 상장 이후 최저로 내려간 간접 영향 구간입니다."
+      },
+      "further_reading": [
+        {
+          "title": "CNBC — Nvidia delays 10-Q report",
+          "url": "https://www.cnbc.com/2026/12/04/nvidia-says-quarterly-earnings-filing-will-be-delayed.html",
+          "why_ko": "지연 사유(이사회 조사 범위, 수출통제 검토)와 2006년 이후 첫 지연이라는 맥락, 예상 제출일을 정리했습니다."
+        },
+        {
+          "title": "Axios — Nvidia acknowledges 'material weaknesses'",
+          "url": "https://www.axios.com/2026/12/04/nvidia-jensen-huang-scandal-10q",
+          "why_ko": "공시 속 ‘중대한 취약점’ 문구를 항목별로 인용합니다."
+        },
+        {
+          "title": "BBC — Nvidia shares tumble and US markets slide on ongoing AI concerns",
+          "url": "https://www.bbc.com/news/articles/cqgm340l8x41o",
+          "why_ko": "반도체·데이터센터 기업 하락 폭과 오픈AI 보도, 고용 지표를 함께 묶어 설명합니다."
+        },
+        {
+          "title": "MarketWatch — U.S. stocks slide as OpenAI revenue, Nvidia controversy weigh",
+          "url": "https://www.marketwatch.com/story/u-s-stocks-slide-as-openai-revenue-nvidia-controversy-weigh-be063cec",
+          "why_ko": "3대 지수와 엔비디아 종가를 포인트·퍼센트까지 확인할 수 있습니다."
         }
       ],
       "pre_chart": null
