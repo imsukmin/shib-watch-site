@@ -1,9 +1,9 @@
 {
-  "generated_at_kst": "2026-12-05 09:21",
+  "generated_at_kst": "2026-12-06 09:20",
   "timezone_note": "Event dates are calendar dates as reported (mostly US/ME/Asia news days). Chart overlays use UTC midnight of start/end unless noted. Prices come only from Binance klines CSV — never invented.",
   "data_choice": "Chart uses daily (1d) candles for 2017-08-17 → 2026-09-27 (~3.3k points) with rangeslider. Full-span hourly (~75k) would make Plotly HTML too heavy; hourly CSV kept for recent 1y (btc_usdt_1h_recent.csv) and original 2026 window (btc_usdt_1h.csv).",
   "hormuz_blockade_verdict": "NO single official 'Hormuz permanently sealed to all shipping' event; YES severe multi-month disruption from 2026-02-28 with Iranian transit warnings/attacks and a US naval blockade of Iranian ports. Traffic fell from ~125/day prewar to single digits at times in September 2026.",
-  "event_count": 129,
+  "event_count": 130,
   "events": [
     {
       "id": "bitcoin-whitepaper-2008",
@@ -7264,9 +7264,10 @@
         "btc-62k-low-nov-2026",
         "yen-carry-unwind-aug-2024",
         "binance-hot-wallet-hack-2026",
-        "deepseek-ai-shock-jan-2025"
+        "deepseek-ai-shock-jan-2025",
+        "btc-40k-openai-anthropic-crypto-dec-2026"
       ],
-      "then_vs_now_ko": "11월 9일 급락($74k 하회), 11월 15일 $62,006, 11월 21일 $55,130 저점은 주로 증시 약세·레버리지 청산과 함께 나왔습니다. 이번 12월 3일은 정부 기관의 암호 보안 경고와 빅테크 공동성명이라는, 가격 바깥의 ‘기술적 신뢰’ 이슈가 계기라는 점이 다릅니다. 가격 수준으로는 2024년 8월 5일 엔 캐리 청산(저점 $49,000) 이후 가장 낮습니다. 10월 29일 바이낸스 핫월렛 해킹은 특정 거래소의 보안 사고였고, 이번은 비트코인 자체 서명 방식에 대한 우려라는 점에서 성격이 다릅니다. 다만 실제로 깨졌다는 증거는 아직 없습니다.",
+      "then_vs_now_ko": "11월 9일 급락($74k 하회), 11월 15일 $62,006, 11월 21일 $55,130 저점은 주로 증시 약세·레버리지 청산과 함께 나왔습니다. 이번 12월 3일은 정부 기관의 암호 보안 경고와 빅테크 공동성명이라는, 가격 바깥의 ‘기술적 신뢰’ 이슈가 계기라는 점이 다릅니다. 가격 수준으로는 2024년 8월 5일 엔 캐리 청산(저점 $49,000) 이후 가장 낮습니다. 10월 29일 바이낸스 핫월렛 해킹은 특정 거래소의 보안 사고였고, 이번은 비트코인 자체 서명 방식에 대한 우려라는 점에서 성격이 다릅니다. 다만 실제로 깨졌다는 증거는 아직 없습니다. 이 $50,855 저점은 12월 5일(한국 시간) 다시 하회됐고, 22:09에 $40,832.87(바이낸스)까지 내려갔습니다. 같은 날 미국 시간 오픈AI·앤트로픽이 ‘암호 약점을 찾아 정부에 알렸다’는 공동성명을 냈고, 그 구간은 별도 마커로 적어 두었습니다.",
       "angles_ko": {
         "price_market": "바이낸스 BTC 13:00 시가 $59,379.72 → 18:36 $55,130 하회 → 18:52 $53,000 하회 → 21:55 저점 $50,855(약 −14.4%, 2024년 8월 이후 최저). 12월 4일 05:07 재저점 $51,169, 09:30 약 $53,219. ETH 저점은 21:14 $1,480. SHIB 21:10 0.00000331(상장 이후 최저).",
         "news_reg": "NSA의 PQC 즉시 전환 권고(12월 2일), ONCD·NSA·CISA 공동성명(‘즉각적·광범위한 위협 아님’), 빅테크 8곳 공동성명, 앤트로픽 11월 30일 격자 암호 논문(실용성 낮다는 평가), 클라우드플레어 CEO 발언, 머스크 ‘지금은 안전’ 발언을 원문 날짜와 함께 확인하세요. 2030년·2035년 기한은 기존 NIST IR 8547·OMB M-26-15 일정입니다. 청산은 시각이 찍힌 스냅샷만 인용하세요.",
@@ -7371,9 +7372,10 @@
         "nvidia-ceo-reinstated-nov-2026",
         "spx-correction-nvda-sec-nov-2026",
         "us-equity-ai-selloff-nov-2026",
-        "btc-quantum-ai-crypto-selloff-dec-2026"
+        "btc-quantum-ai-crypto-selloff-dec-2026",
+        "btc-40k-openai-anthropic-crypto-dec-2026"
       ],
-      "then_vs_now_ko": "11월 12일은 젠슨 황의 사임, 11월 20일은 SEC 회계 조사 보도와 엔비디아 −14.01%·S&P 500 조정 진입, 11월 23일은 황의 복귀와 +31.48%였습니다. 이번 12월 4일은 회사가 직접 내부통제의 ‘중대한 취약점’을 인정하고 10-Q를 제때 내지 못한 날로, 보도·인사 문제에서 공시·회계 신뢰 문제로 한 단계 넘어갔다는 점이 다릅니다. 지수 하락 폭은 11월 5일(나스닥 −5.5%)이나 11월 20일(나스닥 −5.28%)보다 작았습니다. 비트코인은 12월 3일 양자·AI 암호 우려 급락($50,855) 뒤 다시 밀려, 미국 장 마감 뒤 $42,000까지 내려갔습니다.",
+      "then_vs_now_ko": "11월 12일은 젠슨 황의 사임, 11월 20일은 SEC 회계 조사 보도와 엔비디아 −14.01%·S&P 500 조정 진입, 11월 23일은 황의 복귀와 +31.48%였습니다. 이번 12월 4일은 회사가 직접 내부통제의 ‘중대한 취약점’을 인정하고 10-Q를 제때 내지 못한 날로, 보도·인사 문제에서 공시·회계 신뢰 문제로 한 단계 넘어갔다는 점이 다릅니다. 지수 하락 폭은 11월 5일(나스닥 −5.5%)이나 11월 20일(나스닥 −5.28%)보다 작았습니다. 비트코인은 12월 3일 양자·AI 암호 우려 급락($50,855) 뒤 다시 밀려, 미국 장 마감 뒤 $42,000까지 내려갔습니다. 08:09의 $42,000 뒤 비트코인은 17:45 $45,427.81까지 되돌렸다가, 21:30에 다시 $42,000 아래로 내려가 22:09 $40,832.87로 새 저점을 썼습니다. 그날 하루 흐름과 오픈AI·앤트로픽 공동성명은 별도 마커로 적어 두었습니다.",
       "angles_ko": {
         "price_market": "나스닥 −2.37%(24,186.78), S&P 500 −1.47%(7,297.07), 다우 −0.77%(50,760.79), 엔비디아 −7.8%($138.81). 바이낸스 BTC 정규장 $51,849 → $48,792(약 −5.9%, 저점 05:31 $47,500), 장 마감 뒤 08:09 $42,000. SHIB 정규장 약 −3.5%, 08:09 0.00000270(상장 이후 최저).",
         "news_reg": "엔비디아 10-Q 지연 공시(재무보고 내부통제 ‘중대한 취약점’, 이사회 독립 조사, 수출통제 검토), 세마포의 지연 보도, WSJ의 오픈AI 매출 목표 미달 보도(오픈AI 확인 없음), 11월 고용 −6천 명. 제출 예정일(12월 9일 전후)과 이후 정정 여부를 공시로 확인하세요.",
@@ -7399,6 +7401,86 @@
           "title": "MarketWatch — U.S. stocks slide as OpenAI revenue, Nvidia controversy weigh",
           "url": "https://www.marketwatch.com/story/u-s-stocks-slide-as-openai-revenue-nvidia-controversy-weigh-be063cec",
           "why_ko": "3대 지수와 엔비디아 종가를 포인트·퍼센트까지 확인할 수 있습니다."
+        }
+      ],
+      "pre_chart": null
+    },
+    {
+      "id": "btc-40k-openai-anthropic-crypto-dec-2026",
+      "title_ko": "BTC $40,832 저점(2024년 1월 이후 최저) · 오픈AI·앤트로픽 ‘암호 약점’ 공동성명",
+      "title_en": "Bitcoin hits $40,832 (lowest since Jan 2024); OpenAI and Anthropic joint statement on cryptography weaknesses",
+      "start": "2026-12-05",
+      "end": "2026-12-05",
+      "category": "crypto",
+      "severity": 5,
+      "summary_ko": "한국 시간 12월 5일, 바이낸스 비트코인은 00:00 시가 $51,492.97에서 하루 내내 밀려 22:09에 $40,832.87까지 떨어졌다(시가 대비 약 −20.7%). 2024년 1월 26일 이후 가장 낮은 가격이다. 08:09 $42,000까지 내려간 뒤 17:45 $45,427.81까지 되돌렸지만, 21:30에 다시 $42,000 아래로 내려가 새 저점을 썼고, 일봉 종가(23:59)는 $42,951.21(약 −16.6%)였다. SHIB는 시가 0.00000341에서 08:09 0.00000270(하루 저점, 약 −20.8%)까지, 22:09에 0.00000276까지 다시 밀렸고 종가는 0.00000287이었다. 미국 시간 5일(한국 시간 6일 02:21 오픈AI X 게시) 오픈AI와 앤트로픽은 공동성명에서 출시 전 모델을 시험하다 인터넷을 지키는 일부 암호의 수학적 약점을 각각 찾아 미국 정부에 알렸고, 12월 2일 정부 발표가 이를 언급한 것이라고 밝혔다. NIST 양자내성 표준과는 무관하고 일반에 즉각적인 위협은 아니라고 했다. 성명이 나온 직후 비트코인은 02:21 $43,355에서 02:46 $44,997.69까지 올랐다.",
+      "sources": [
+        {
+          "title": "OpenAI — Joint statement from OpenAI and Anthropic on recent advances in cryptography (December 5, 2026)",
+          "url": "https://openai.com/index/joint-statement-recent-advances-cryptography/"
+        },
+        {
+          "title": "OpenAI on X — 'Joint statement from OpenAI and Anthropic on recent advances in cryptography' (2026-12-06 02:21 KST)",
+          "url": "https://x.com/OpenAI/status/2129265016436334731"
+        },
+        {
+          "title": "CNBC — Bitcoin trades below $41,000, cut in half in one month from AI encryption fears (Dec 5, 2026, 10:23 AM EST; Coin Metrics low $40,906.74; Standard Chartered)",
+          "url": "https://www.cnbc.com/2026/12/05/bitcoin-ai-encryption-quantum-risk.html"
+        },
+        {
+          "title": "CoinDesk — Bitcoin rebounds to $44,600 as OpenAI, Anthropic downplay encryption threat (Dec 5, 2026, 12:56 p.m. EST)",
+          "url": "https://www.coindesk.com/markets/2026/12/05/bitcoin-rebounds-to-usd44-600-as-openai-anthropic-downplay-encryption-threat"
+        },
+        {
+          "title": "GONOGO_Korea on X — 모건스탠리 ‘신뢰하되, 업그레이드하라(Trust, but Upgrade)’ 보고서 정리 (2026-12-06 00:34 KST)",
+          "url": "https://x.com/GONOGO_Korea/status/2129237974550532473"
+        },
+        {
+          "title": "Binance public API — BTCUSDT/SHIBUSDT 1m·5m klines 2026-12-04 18:00 ~ 12-06 09:17 KST, 1d klines since 2024-01 (fetched 2026-12-06 09:20 KST; low $40,832.87 at 22:09 KST 5 Dec)",
+          "url": "https://data-api.binance.vision/api/v3/klines?symbol=BTCUSDT&interval=1m"
+        }
+      ],
+      "phases": [],
+      "body_ko": "배경\n12월 2일(미국 시간) 미국 국가안보국(NSA)이 양자내성암호(PQC) 전환을 앞당기라고 권고했고, 같은 날 백악관 국가사이버국장실(ONCD)·NSA·CISA 공동성명은 ‘즉각적이고 광범위한 위협은 아니다’라고 밝혔습니다. 비트코인은 12월 3일 $50,855(별도 마커)까지 내려갔고, 미국 시간 12월 4일 엔비디아 10-Q 지연과 기술주 약세 뒤 한국 시간 5일 08:09 $42,000까지 떨어졌습니다(별도 마커). 정부 발표는 어떤 시스템이 영향을 받는지 밝히지 않았습니다.\n\n무슨 일\n한국 시간 12월 5일(토), 바이낸스 1분봉 기준 비트코인은 00:00 시가 $51,492.97(00:02 고점 $51,735.68)에서 08:09 $42,000까지 내려간 뒤, 17:45 $45,427.81까지 되돌렸습니다. 저녁에 다시 밀려 21:30에 $42,000 아래(저점 $41,900), 21:50에 $41,500 아래로 내려갔고, 22:09에 $40,832.87로 하루 저점을 찍었습니다. 다음 1분봉(22:10) 저점도 $40,875.02였습니다. 바이낸스 일봉으로 이보다 낮았던 마지막 날은 2024년 1월 26일입니다. CNBC는 코인메트릭스 기준 저점을 $40,906.74로 전하며 ‘한 달 만에 절반’이 됐다고 적었습니다(11월 4일 대비 약 50%).\n\n미국 시간 5일에는 오픈AI와 앤트로픽이 공동성명을 냈습니다(오픈AI X 게시는 한국 시간 6일 02:21). 내용은 ① 최근 몇 달 동안 출시 전 모델을 시험하던 두 회사 연구진이 인터넷을 지키는 일부 암호에서 약점을 각각 찾았고, ② 약점은 바탕 수학에 원래 있던 것이며 NIST 양자내성 표준에는 영향이 없고 일반에 즉각적인 위협이 아니며, ③ 곧바로 미국 정부에 알려 공개 범위와 시점을 협의해 왔고 12월 2일 정부 발표가 이 발견을 언급한 것이라는 점입니다. 또 이 약점은 앤트로픽의 최근 격자 암호 논문과는 관련이 없고, 두 회사는 자사 시스템의 양자내성암호 전환을 ‘몇 년 뒤’에서 2027년 상반기로 앞당기며(핵심 시스템은 더 일찍), 발견 방법과 정확한 시점은 공개하지 않는다고 밝혔습니다. 어떤 암호가 약점을 가졌는지는 성명에 적혀 있지 않습니다. 코인데스크는 오픈AI의 댄 로버츠와 마크 첸 최고연구책임자가 ‘일반 컴퓨터로 양자컴퓨터 수준의 문제를 풀 수 있는 돌파구를 정보기관에 보고했다’는 마틴 슈크렐리의 주장을 부인했다고 전했습니다.\n\n시장·가격에 미친 영향\n바이낸스 기준 비트코인 일봉 종가(5일 23:59)는 $42,951.21로 시가 대비 약 −16.6%, 저점은 시가 대비 약 −20.7%입니다. 6일 00:55에 $41,987.84까지 다시 내려갔다가, 성명 게시 시각 전후 02:21 $43,355.40에서 02:22 고점 $44,420.54로 1분 사이 약 2.5% 올랐고, 02:46 $44,997.69(저점 대비 약 +10.2%)까지 반등했습니다. 09:17 기준은 약 $43,295.85입니다. SHIB는 5일 시가 0.00000341에서 08:09 0.00000270(하루 저점, 08:09의 상장 이후 최저와 같은 값)까지, 저녁 22:09에 0.00000276까지 다시 내려갔고 종가는 0.00000287(약 −15.8%)이었습니다. 6일 09:17 기준은 0.00000302입니다. 코인데스크는 코인글래스 집계를 인용해 24시간 동안 약 44억 8천만 달러의 가상자산 포지션이 청산됐고 그중 36억 6천만 달러가 롱이었다고 전했습니다.\n\n전망·해석(각 기관 의견)\nCNBC에 따르면 스탠다드차타드의 제프 켄드릭은 ‘분산된 거버넌스가 다른 블록체인보다 조율을 어렵게 한다’며 비트코인의 2027년 전망치를 $200,000에서 $100,000로 낮췄습니다. 고노고가 정리한 모건스탠리 보고서 ‘신뢰하되, 업그레이드하라(Trust, but Upgrade)’는 비트코인 서명이 실제로 뚫릴 수 있다는 공개된 근거는 아직 없다고 보면서, 중앙 권한이 없는 비트코인이 제때 업그레이드할 수 있느냐는 거버넌스 문제를 핵심 위험으로 꼽았습니다.",
+      "learn_points_ko": [
+        "이날 저점(22:09)은 오픈AI·앤트로픽 성명(한국 시간 6일 02:21 게시)보다 먼저 나왔습니다. 성명은 하락의 원인이 아니라, 하락 뒤 반등 구간과 겹친 소식입니다.",
+        "‘암호에 약점이 있다’는 발표와 ‘비트코인 서명이 깨졌다’는 것은 다릅니다. 이번 성명은 어떤 암호인지 밝히지 않았고, NIST 양자내성 표준과는 무관하며 즉각적인 위협이 아니라고 했습니다.",
+        "가격은 거래소마다 다릅니다. 같은 저점이 바이낸스 $40,832.87, 코인메트릭스 $40,906.74(CNBC)로 다르게 기록됐으니, 비교할 때는 출처를 맞추세요.",
+        "하루 안에도 저점이 두 번(08:09 $42,000, 22:09 $40,832.87) 나왔습니다. 첫 저점 뒤 반등을 바닥으로 단정하지 않는 편이 안전합니다."
+      ],
+      "learn_if_again_ko": "AI·양자 관련 암호 소식이 나오면 ① 발표 원문(회사·정부)에서 어떤 암호가 영향을 받는지, ‘즉각적 위협’ 여부를 직접 확인하고, ② 발표 시각을 한국 시간으로 바꿔 바이낸스 1분봉의 저점·반등 시각과 비교하고, ③ 기관 보고서는 ‘누구의 의견인지’ 나눠 읽고, ④ 청산 규모 같은 숫자는 집계 출처(코인글래스 등)와 기간을 함께 보세요.",
+      "similar_event_ids": [
+        "btc-quantum-ai-crypto-selloff-dec-2026",
+        "nasdaq-selloff-nvda-10q-delay-dec-2026",
+        "btc-55k-low-nov-2026",
+        "btc-62k-low-nov-2026"
+      ],
+      "then_vs_now_ko": "12월 3일은 NSA 권고와 빅테크 공동성명 뒤 비트코인이 $50,855까지, 12월 5일 아침(한국 시간)은 미국 장 마감 뒤 $42,000까지 내려간 날이었습니다. 이번 5일 저녁 저점 $40,832.87은 그보다 더 낮아 2024년 1월 26일 이후 최저입니다. 다른 점은, 같은 날 미국 시간에 AI 회사들이 직접 ‘우리가 약점을 찾아 정부에 알렸다’고 밝히며 12월 2일 정부 발표의 출처가 드러났다는 것입니다. 다만 성명은 어떤 암호인지 밝히지 않았고, 비트코인 서명이 깨졌다는 공개된 근거도 아직 없습니다.",
+      "angles_ko": {
+        "price_market": "바이낸스 BTC 5일 시가 $51,492.97 → 22:09 저점 $40,832.87(약 −20.7%, 2024년 1월 26일 이후 최저), 종가 $42,951.21(약 −16.6%). 6일 02:46 $44,997.69까지 반등. SHIB 시가 0.00000341 → 08:09 0.00000270, 22:09 0.00000276, 종가 0.00000287.",
+        "news_reg": "오픈AI·앤트로픽 공동성명(암호 바탕 수학의 약점 발견·정부 보고, NIST PQC 표준 무관, 즉각적 위협 아님, 자사 PQC 전환 2027년 상반기로 앞당김). 12월 2일 ONCD·NSA·CISA 성명이 이 발견을 언급. 영향받는 알고리즘은 아직 공개되지 않았습니다.",
+        "shib_vs_btc_macro": "시바 단독 소식은 없습니다. SHIB는 하루 저점이 아침 08:09에 나왔고, 저녁 비트코인 새 저점 때는 0.00000276으로 아침 저점을 깨지 않았습니다. 비트코인 암호 우려에 따른 간접 영향 구간입니다."
+      },
+      "further_reading": [
+        {
+          "title": "OpenAI — Joint statement from OpenAI and Anthropic on recent advances in cryptography",
+          "url": "https://openai.com/index/joint-statement-recent-advances-cryptography/",
+          "why_ko": "두 회사가 무엇을 찾았고 무엇이 아닌지(NIST 표준 무관, 즉각적 위협 아님)를 원문으로 확인할 수 있습니다."
+        },
+        {
+          "title": "CNBC — Bitcoin trades below $41,000, cut in half in one month",
+          "url": "https://www.cnbc.com/2026/12/05/bitcoin-ai-encryption-quantum-risk.html",
+          "why_ko": "NSA 경고 문구와 스탠다드차타드의 거버넌스 우려, 전망치 하향을 정리했습니다."
+        },
+        {
+          "title": "CoinDesk — Bitcoin rebounds to $44,600 as OpenAI, Anthropic downplay encryption threat",
+          "url": "https://www.coindesk.com/markets/2026/12/05/bitcoin-rebounds-to-usd44-600-as-openai-anthropic-downplay-encryption-threat",
+          "why_ko": "성명 뒤 반등과 오픈AI 연구진의 루머 부인, 청산 규모(코인글래스)를 다룹니다."
+        },
+        {
+          "title": "GONOGO_Korea — 모건스탠리 ‘Trust, but Upgrade’ 정리",
+          "url": "https://x.com/GONOGO_Korea/status/2129237974550532473",
+          "why_ko": "비트코인 업그레이드 거버넌스(BIP-360·361)와 시나리오를 한국어로 길게 정리했습니다."
         }
       ],
       "pre_chart": null
