@@ -1,9 +1,9 @@
 {
-  "generated_at_kst": "2026-12-06 09:20",
+  "generated_at_kst": "2026-12-11 09:19",
   "timezone_note": "Event dates are calendar dates as reported (mostly US/ME/Asia news days). Chart overlays use UTC midnight of start/end unless noted. Prices come only from Binance klines CSV — never invented.",
   "data_choice": "Chart uses daily (1d) candles for 2017-08-17 → 2026-09-27 (~3.3k points) with rangeslider. Full-span hourly (~75k) would make Plotly HTML too heavy; hourly CSV kept for recent 1y (btc_usdt_1h_recent.csv) and original 2026 window (btc_usdt_1h.csv).",
   "hormuz_blockade_verdict": "NO single official 'Hormuz permanently sealed to all shipping' event; YES severe multi-month disruption from 2026-02-28 with Iranian transit warnings/attacks and a US naval blockade of Iranian ports. Traffic fell from ~125/day prewar to single digits at times in September 2026.",
-  "event_count": 130,
+  "event_count": 131,
   "events": [
     {
       "id": "bitcoin-whitepaper-2008",
@@ -7373,9 +7373,10 @@
         "spx-correction-nvda-sec-nov-2026",
         "us-equity-ai-selloff-nov-2026",
         "btc-quantum-ai-crypto-selloff-dec-2026",
-        "btc-40k-openai-anthropic-crypto-dec-2026"
+        "btc-40k-openai-anthropic-crypto-dec-2026",
+        "us-stocks-3pct-selloff-cpi-ai-financing-dec-2026"
       ],
-      "then_vs_now_ko": "11월 12일은 젠슨 황의 사임, 11월 20일은 SEC 회계 조사 보도와 엔비디아 −14.01%·S&P 500 조정 진입, 11월 23일은 황의 복귀와 +31.48%였습니다. 이번 12월 4일은 회사가 직접 내부통제의 ‘중대한 취약점’을 인정하고 10-Q를 제때 내지 못한 날로, 보도·인사 문제에서 공시·회계 신뢰 문제로 한 단계 넘어갔다는 점이 다릅니다. 지수 하락 폭은 11월 5일(나스닥 −5.5%)이나 11월 20일(나스닥 −5.28%)보다 작았습니다. 비트코인은 12월 3일 양자·AI 암호 우려 급락($50,855) 뒤 다시 밀려, 미국 장 마감 뒤 $42,000까지 내려갔습니다. 08:09의 $42,000 뒤 비트코인은 17:45 $45,427.81까지 되돌렸다가, 21:30에 다시 $42,000 아래로 내려가 22:09 $40,832.87로 새 저점을 썼습니다. 그날 하루 흐름과 오픈AI·앤트로픽 공동성명은 별도 마커로 적어 두었습니다.",
+      "then_vs_now_ko": "11월 12일은 젠슨 황의 사임, 11월 20일은 SEC 회계 조사 보도와 엔비디아 −14.01%·S&P 500 조정 진입, 11월 23일은 황의 복귀와 +31.48%였습니다. 이번 12월 4일은 회사가 직접 내부통제의 ‘중대한 취약점’을 인정하고 10-Q를 제때 내지 못한 날로, 보도·인사 문제에서 공시·회계 신뢰 문제로 한 단계 넘어갔다는 점이 다릅니다. 지수 하락 폭은 11월 5일(나스닥 −5.5%)이나 11월 20일(나스닥 −5.28%)보다 작았습니다. 비트코인은 12월 3일 양자·AI 암호 우려 급락($50,855) 뒤 다시 밀려, 미국 장 마감 뒤 $42,000까지 내려갔습니다. 08:09의 $42,000 뒤 비트코인은 17:45 $45,427.81까지 되돌렸다가, 21:30에 다시 $42,000 아래로 내려가 22:09 $40,832.87로 새 저점을 썼습니다. 그날 하루 흐름과 오픈AI·앤트로픽 공동성명은 별도 마커로 적어 두었습니다. 엿새 뒤인 12월 10일(미국 시간)에는 연준 금리 인상 다음 날 물가 지표와 AI 데이터센터 자금 우려가 겹쳐 다우 −3.13%, S&P 500 −2.91%, 나스닥 −3.03%로 더 크게 내렸고, 그 구간은 별도 마커로 적어 두었습니다.",
       "angles_ko": {
         "price_market": "나스닥 −2.37%(24,186.78), S&P 500 −1.47%(7,297.07), 다우 −0.77%(50,760.79), 엔비디아 −7.8%($138.81). 바이낸스 BTC 정규장 $51,849 → $48,792(약 −5.9%, 저점 05:31 $47,500), 장 마감 뒤 08:09 $42,000. SHIB 정규장 약 −3.5%, 08:09 0.00000270(상장 이후 최저).",
         "news_reg": "엔비디아 10-Q 지연 공시(재무보고 내부통제 ‘중대한 취약점’, 이사회 독립 조사, 수출통제 검토), 세마포의 지연 보도, WSJ의 오픈AI 매출 목표 미달 보도(오픈AI 확인 없음), 11월 고용 −6천 명. 제출 예정일(12월 9일 전후)과 이후 정정 여부를 공시로 확인하세요.",
@@ -7481,6 +7482,127 @@
           "title": "GONOGO_Korea — 모건스탠리 ‘Trust, but Upgrade’ 정리",
           "url": "https://x.com/GONOGO_Korea/status/2129237974550532473",
           "why_ko": "비트코인 업그레이드 거버넌스(BIP-360·361)와 시나리오를 한국어로 길게 정리했습니다."
+        }
+      ],
+      "pre_chart": null
+    },
+    {
+      "id": "us-stocks-3pct-selloff-cpi-ai-financing-dec-2026",
+      "title_ko": "미국 증시 3% 안팎 급락(다우 −1,586p) · 물가·AI 자금 조달 우려",
+      "title_en": "US stocks fall ~3% (Dow −1,586 points) on sticky inflation and AI financing worries",
+      "start": "2026-12-10",
+      "end": "2026-12-10",
+      "category": "equity",
+      "severity": 4,
+      "summary_ko": "미국 시간 12월 10일(목, 한국 시간 10일 23:30~11일 06:00 정규장) 다우가 −3.13%(−1,586.58포인트)에 49,148.59, S&P 500이 −2.91%(−211.50포인트)에 7,046.57, 나스닥 종합이 −3.03%(−729.04포인트)에 23,334.34로 마감했다. 다우는 11월 5일 이후, S&P 500과 나스닥은 11월 20일 이후 가장 큰 하루 하락이고, 변동성지수(VIX)는 26.23으로 마감했다. 전날(9일) 연준은 기준금리를 0.25%포인트 올려 4.00~4.25%로 만들고 2027년 추가 인상을 시사했다. 10일 아침 나온 11월 소비자물가(CPI)는 전월 대비 −0.1%(연 3.7%)로 예상과 같았지만, 근원 물가는 +0.2%(반올림 전 0.245%, 연 2.9%)로 여전히 높다는 평가가 나왔다. 같은 날 엔스케일이 앤트로픽과 연결된 웨스트버지니아 데이터센터 공사를 자금 조달 때문에 멈췄다고 밝히면서 AI 투자 자금 우려가 다시 커졌다. 같은 정규장 구간 바이낸스 비트코인은 $48,357에서 $47,337(약 −2.1%)로, SHIB는 0.00000330에서 0.00000324(약 −1.8%)로 내렸다. 한국 시간 11일 아침 코스피는 개장 직후 매도 사이드카가 발동됐다.",
+      "sources": [
+        {
+          "title": "CNBC — Stock market news for Dec. 10, 2026: Dow drops 1,500 points for worst day since early November (4:21 PM EST; Dow 49,148.59 −3.13%, S&P 7,046.57 −2.91%, Nasdaq 23,334.34 −3.03%)",
+          "url": "https://www.cnbc.com/2026/12/09/stock-market-today-live-updates.html"
+        },
+        {
+          "title": "MarketWatch — U.S. Stocks Slide on Inflation, Nvidia, AI Funding Fears (Dec 10, 2026, 4:26 p.m. ET; point changes)",
+          "url": "https://www.marketwatch.com/story/u-s-stocks-slide-on-inflation-nvidia-ai-funding-fears-4af39941"
+        },
+        {
+          "title": "Reuters via Investing.com — Wall St tumbles around 3% as AI fears jolt tech, more rate hikes seen (VIX 26.23; Caterpillar −7.8%, CoreWeave −6.4%, Nebius −9.9%, Nvidia −5.5%)",
+          "url": "https://www.investing.com/news/economy-news/wall-st-futures-drop-as-nvidia-warning-hawkish-fed-sap-sentiment-5078748"
+        },
+        {
+          "title": "AP — How major US stock indexes fared Thursday 12/10/2026",
+          "url": "https://apnews.com/article/wall-street-stocks-dow-nasdaq-e236400c210bfe20ab0fd642a35c89a8"
+        },
+        {
+          "title": "CNBC — U.S. consumer prices dip in November, but annual rate still 3.7% (core +0.2% m/m, 2.9% y/y)",
+          "url": "https://www.cnbc.com/2026/12/10/cpi-inflation-report-november-2026.html"
+        },
+        {
+          "title": "Reuters via Investing.com — US inflation remains high, but lower gasoline prices offer some relief (core CPI +0.245% before rounding)",
+          "url": "https://www.investing.com/news/economy-news/us-monthly-consumer-prices-fall-in-november-inflation-still-too-high-5079522"
+        },
+        {
+          "title": "Federal Reserve — FOMC statement, December 9, 2026 (target range raised to 4 to 4-1/4 percent)",
+          "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209a.htm"
+        },
+        {
+          "title": "연합뉴스 — [속보] 코스피 급락에 매도 사이드카 발동 (2026-12-11 09:07 KST)",
+          "url": "https://www.yna.co.kr/view/AKR20261211037800008"
+        },
+        {
+          "title": "WSJ on X — Dow down 1,400 points as fresh inflation data and AI financing woes add to anxiety",
+          "url": "https://x.com/WSJ/status/2131097998062940527"
+        },
+        {
+          "title": "WSJ on X — Wall Street worries the Fed might break the bull market",
+          "url": "https://x.com/WSJ/status/2131132484603498858"
+        },
+        {
+          "title": "TechCrunch on X — Nscale pauses construction of Anthropic data center",
+          "url": "https://x.com/TechCrunch/status/2131041011530916308"
+        },
+        {
+          "title": "MorningBrew on X — index-by-index losses for Dec 10",
+          "url": "https://x.com/MorningBrew/status/2131134460384976948"
+        },
+        {
+          "title": "Future__Walker on X — November CPI headline/core m/m",
+          "url": "https://x.com/Future__Walker/status/2131025584717496808"
+        },
+        {
+          "title": "GONOGO_Korea on X — rate swaps pricing a January Fed hike",
+          "url": "https://x.com/GONOGO_Korea/status/2131030587632931266"
+        },
+        {
+          "title": "ngnicky on X — KOSPI sell-side sidecar 7 minutes into the Dec 11 open",
+          "url": "https://x.com/ngnicky/status/2131179387945152885"
+        },
+        {
+          "title": "Binance public API — BTCUSDT/SHIBUSDT 1m klines, 2026-12-10 18:00 ~ 12-11 09:17 KST (fetched 2026-12-11 09:18 KST)",
+          "url": "https://data-api.binance.vision/api/v3/klines?symbol=BTCUSDT&interval=1m"
+        }
+      ],
+      "phases": [],
+      "body_ko": "배경\n연준은 9월 16일 2023년 이후 처음 금리를 올렸고(별도 마커), 미국 시간 12월 9일(한국 시간 10일 04:00 발표) 0.25%포인트를 한 번 더 올려 기준금리를 4.00~4.25%로 만들었습니다. 점도표에서는 2027년에도 최소 두 차례 인상을 예상했습니다. 그 사이 미국 증시는 11월 5일 AI 규제 우려(나스닥 −5.5%), 11월 20일 S&P 500 조정 진입, 12월 4일 엔비디아 10-Q 지연(각각 별도 마커)으로 여러 번 크게 흔들렸습니다.\n\n무슨 일\n미국 시간 12월 10일(목) 아침(한국 시간 10일 22:30) 11월 소비자물가(CPI)가 나왔습니다. 전체 물가는 휘발유 가격 하락(−8.6%)으로 전월 대비 −0.1%, 1년 전보다 3.7%로 예상과 같았습니다. 식품·에너지를 뺀 근원 물가는 +0.2%로 예상과 같았지만, 반올림 전 0.245%였고 연간으로는 2.9%(10월 2.8%)로 올라 ‘여전히 높다’는 평가가 많았습니다(로이터). 같은 날 엔비디아가 투자한 엔스케일이 앤트로픽과 연결된 웨스트버지니아 데이터센터 공사를 자금을 구할 때까지 멈춘다고 밝혔고, 이 소식이 AI 데이터센터 투자 자금이 막힐 수 있다는 걱정을 다시 키웠습니다. 장중 다우는 오후 한때 1,400포인트 넘게 빠졌고, 마감 때는 낙폭이 더 커졌습니다.\n\n시장·가격에 미친 영향\n정규장 종가 기준 다우는 −3.13%(−1,586.58포인트) 49,148.59로 11월 5일 이후 가장 큰 하락, S&P 500은 −2.91%(−211.50포인트) 7,046.57, 나스닥 종합은 −3.03%(−729.04포인트) 23,334.34로 둘 다 11월 20일 이후 가장 큰 하락이었습니다(CNBC·마켓워치·로이터). AP는 S&P 500이 사상 최고치보다 9.9% 낮은 수준으로 돌아갔다고 적었습니다. 로이터에 따르면 변동성지수(VIX)는 26.23으로 11월 26일 이후 가장 높게 마감했고, S&P 500 11개 업종이 모두 내렸습니다. 데이터센터 장비를 공급하는 캐터필러 −7.8%, 코어위브 −6.4%, 네비우스 −9.9%, 엔비디아 −5.5%, 필라델피아 반도체지수 −4.7%였습니다.\n\n바이낸스 1분봉 기준 비트코인은 CPI 발표 시각(한국 시간 10일 22:30) $48,508 부근이었고, 정규장 시작(23:30) $48,357에서 마감(11일 06:00) $47,337로 약 −2.1% 내렸습니다. 정규장 중 저점은 11일 01:02 $47,182입니다. 장 마감 뒤에도 밀려 08:00에 $46,693까지 내려갔고, 09:17 기준 약 $46,935입니다. SHIB는 같은 정규장 구간 0.00000330에서 0.00000324(약 −1.8%)로, 08:00에 0.00000320까지 내려갔습니다.\n\n한국 시간 11일 아침에는 코스피가 개장 직후 급락해 09:07에 매도 사이드카(프로그램 매도 호가 5분 정지)가 발동됐습니다(연합뉴스).",
+      "learn_points_ko": [
+        "물가 지표가 ‘예상과 같았다’고 해서 시장이 안심하는 것은 아닙니다. 이번엔 전체 물가는 내렸지만 근원 물가가 여전히 높다는 해석이 우세했고, 금리를 더 올릴 수 있다는 걱정이 이어졌습니다.",
+        "금리 인상 다음 날 증시가 크게 내리면 ‘금리’와 ‘AI 투자 자금’처럼 서로 다른 걱정이 겹친 경우가 많습니다. 기사마다 무엇을 주된 이유로 꼽는지 나눠 읽어 보세요.",
+        "이날 비트코인(약 −2.1%)과 SHIB(약 −1.8%)는 미국 지수(약 −3%)보다 정규장 하락 폭이 작았습니다. 같은 날 같이 내렸다고 늘 같은 크기로 움직이는 것은 아닙니다.",
+        "미국 장 하락은 다음 날 아침 한국 증시에 바로 이어질 수 있습니다. 사이드카는 시장을 멈추는 것이 아니라 프로그램 매도만 5분 멈추는 장치입니다."
+      ],
+      "learn_if_again_ko": "미국 물가 지표 날 증시가 크게 흔들리면 ① 전체·근원 물가를 전월 대비·연간으로 나눠 예상치와 비교하고, ② 연준 결정·점도표와 다음 회의 금리 기대를 확인하고, ③ 지수 종가를 공식 집계(CNBC·AP·로이터 등)로, ④ 같은 시간대 바이낸스 1분봉을 정규장(한국 시간 23:30~06:00, 겨울 기준)과 장 마감 이후로 나눠 차례로 확인하세요.",
+      "similar_event_ids": [
+        "fomc-hike-sep-2026",
+        "us-cpi-oct-2026",
+        "us-equity-ai-selloff-nov-2026",
+        "spx-correction-nvda-sec-nov-2026",
+        "nasdaq-selloff-nvda-10q-delay-dec-2026"
+      ],
+      "then_vs_now_ko": "11월 5일은 AI 규제 우려로 나스닥이 −5.5%, 11월 20일은 SEC 조사 보도로 S&P 500이 −3.7% 내리며 조정에 들어간 날이었습니다. 이번 12월 10일은 하락 폭은 그보다 작지만(S&P −2.91%), 전날 연준의 두 번째 금리 인상과 근원 물가 부담이라는 ‘금리’ 걱정에 데이터센터 자금 조달 문제라는 ‘AI 투자’ 걱정이 겹쳤다는 점이 다릅니다. 12월 4일 엔비디아 10-Q 지연 때(나스닥 −2.37%)보다는 더 크게 내렸습니다. 비트코인은 12월 5일 $40,832 저점 뒤 $48,000대까지 되돌린 상태에서 정규장 동안 약 −2.1% 밀렸습니다.",
+      "angles_ko": {
+        "price_market": "다우 −3.13%(49,148.59), S&P 500 −2.91%(7,046.57), 나스닥 −3.03%(23,334.34), VIX 26.23. 바이낸스 BTC 정규장 $48,357 → $47,337(약 −2.1%, 저점 01:02 $47,182), 장 마감 뒤 08:00 $46,693. SHIB 정규장 0.00000330 → 0.00000324(약 −1.8%).",
+        "news_reg": "연준 12월 9일 +0.25%p 인상(4.00~4.25%, 2027년 추가 인상 시사), 11월 CPI 전월 대비 −0.1%·연 3.7%, 근원 +0.2%·연 2.9%. 엔스케일의 앤트로픽 연계 데이터센터 공사 중단(자금 조달). 다음 연준 회의(1월)의 금리 결정과 데이터센터 자금 소식을 확인하세요.",
+        "shib_vs_btc_macro": "시바 단독 소식은 없습니다. 미국 증시 급락과 같은 정규장 구간에 SHIB는 비트코인과 비슷하게 소폭 밀린(약 −1.8% 대 −2.1%) 간접 영향 구간입니다."
+      },
+      "further_reading": [
+        {
+          "title": "CNBC — Stock market news for Dec. 10, 2026",
+          "url": "https://www.cnbc.com/2026/12/09/stock-market-today-live-updates.html",
+          "why_ko": "3대 지수 종가와 엔스케일·엔비디아·은행주 하락, 전문가 코멘트를 한 번에 볼 수 있습니다."
+        },
+        {
+          "title": "Reuters — Wall St tumbles around 3% as AI fears jolt tech, more rate hikes seen",
+          "url": "https://www.investing.com/news/economy-news/wall-st-futures-drop-as-nvidia-warning-hawkish-fed-sap-sentiment-5078748",
+          "why_ko": "업종별 하락, VIX, 데이터센터 관련 종목 하락 폭과 금리 전망 변화를 정리했습니다."
+        },
+        {
+          "title": "CNBC — U.S. consumer prices dip in November, but annual rate still 3.7%",
+          "url": "https://www.cnbc.com/2026/12/10/cpi-inflation-report-november-2026.html",
+          "why_ko": "11월 CPI의 전체·근원 수치와 휘발유·식품·주거비 흐름을 쉽게 설명합니다."
+        },
+        {
+          "title": "Federal Reserve — FOMC statement, December 9, 2026",
+          "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209a.htm",
+          "why_ko": "금리 인상 결정 원문으로, 연준이 물가를 어떻게 보는지 직접 확인할 수 있습니다."
         }
       ],
       "pre_chart": null
