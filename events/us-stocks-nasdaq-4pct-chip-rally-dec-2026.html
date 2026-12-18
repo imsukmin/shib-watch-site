@@ -1,0 +1,241 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+<meta name="theme-color" content="#0b1020" />
+<title>미국 증시 급반등(나스닥 +4.14% · S&amp;P +3.19%) · AI 반도체 랠리, 유가 +4% · 사건 자세히</title>
+<link rel="stylesheet" crossorigin href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/static/pretendard.min.css" />
+<style>
+
+  :root {
+    --bg: #0b1020;
+    --bg2: #121933;
+    --card: #161e3a;
+    --card2: #1c2648;
+    --border: rgba(255,255,255,0.08);
+    --text: #e8ecf7;
+    --muted: #8b95b5;
+    --accent: #f39c12;
+    --link: #9db4ff;
+    --shib: #ff7a9a;
+    --btc: #f39c12;
+    --down: #e74c3c;
+    --up: #2ecc71;
+    --chip: #243056;
+    --radius: 14px;
+    --shadow: 0 8px 24px rgba(0,0,0,0.28);
+    --font: "Pretendard", "Apple SD Gothic Neo", "Noto Sans KR", system-ui, -apple-system, sans-serif;
+  }
+  * { box-sizing: border-box; }
+  html, body { margin: 0; padding: 0; background: var(--bg); color: var(--text); font-family: var(--font); }
+  body { min-height: 100vh; line-height: 1.55; }
+  a { color: var(--link); text-decoration: none; }
+  a:hover { text-decoration: underline; }
+  .wrap { max-width: 720px; margin: 0 auto; padding: 16px 14px 48px; }
+  .hero {
+    background: linear-gradient(145deg, #182044 0%, #10162d 60%, #0d1328 100%);
+    border: 1px solid var(--border);
+    border-radius: 18px;
+    padding: 18px 16px 16px;
+    box-shadow: var(--shadow);
+    margin-bottom: 14px;
+  }
+  .hero h1 {
+    margin: 8px 0 6px;
+    font-size: 1.28rem;
+    letter-spacing: -0.02em;
+    font-weight: 750;
+    line-height: 1.35;
+  }
+  .hero .sub { color: var(--muted); font-size: 0.86rem; margin: 0 0 12px; }
+  .nav-links {
+    display: flex; flex-wrap: wrap; gap: 8px;
+    position: sticky; top: 0; z-index: 40;
+    background: rgba(13,19,40,0.94);
+    backdrop-filter: blur(10px);
+    -webkit-backdrop-filter: blur(10px);
+    padding: 8px 2px;
+    margin: 0 -2px;
+    border-radius: 12px;
+  }
+  .nav-links a {
+    display: inline-flex; align-items: center; gap: 6px;
+    background: var(--chip); color: var(--text);
+    border: 1px solid var(--border);
+    border-radius: 999px; padding: 7px 12px;
+    font-size: 0.82rem; font-weight: 600;
+    text-decoration: none;
+  }
+  .nav-links a.btc { border-color: rgba(243,156,18,0.35); color: #ffc56a; }
+  .nav-links a.shib { border-color: rgba(255,122,154,0.4); color: #ffb0c4; }
+  .chip {
+    display: inline-block; font-size: 0.75rem; font-weight: 700;
+    padding: 2px 7px; border-radius: 999px; background: var(--chip); color: #c7d0ee;
+  }
+  .chip.geo { background: rgba(231,76,60,0.18); color: #ff9b91; }
+  .chip.fed, .chip.macro { background: rgba(52,152,219,0.18); color: #8fd0ff; }
+  .chip.crypto, .chip.exchange { background: rgba(155,89,186,0.18); color: #d5a8ff; }
+  .chip.policy, .chip.etf_reg { background: rgba(26,188,156,0.18); color: #7ff0d6; }
+  .chip.markets, .chip.equity { background: rgba(243,156,18,0.18); color: #ffd28a; }
+  .chip.burn_supply, .chip.ecosystem { background: rgba(255,122,154,0.18); color: #ffb0c4; }
+  .chip.covid { background: rgba(46,204,113,0.18); color: #8dffb8; }
+  .chip.btctag { background: rgba(243,156,18,0.22); color: #ffd28a; }
+  .chip.shibtag { background: rgba(255,122,154,0.22); color: #ffb0c4; }
+  .chip.sev-high { background: rgba(243,156,18,0.2); color: #ffd28a; }
+  .chip.sev-mid { background: rgba(139,149,181,0.22); color: #c7d0ee; }
+  .chip.sev-low { background: rgba(139,149,181,0.14); color: #8b95b5; }
+  .meta-row { display: flex; flex-wrap: wrap; gap: 6px; align-items: center; margin-bottom: 4px; }
+  .card {
+    background: var(--card);
+    border: 1px solid var(--border);
+    border-radius: var(--radius);
+    padding: 16px 14px;
+    box-shadow: var(--shadow);
+    margin-bottom: 12px;
+  }
+  .card.takeaway {
+    border: 1px solid rgba(243,156,18,0.35);
+    border-left: 4px solid var(--accent);
+    background: linear-gradient(145deg, #1a2748 0%, #161e3a 100%);
+  }
+  .card.takeaway .section-label { color: #ffd28a; }
+  .card.demoted {
+    padding: 12px;
+    box-shadow: none;
+    background: var(--bg2);
+    opacity: 0.92;
+  }
+  .card.demoted .section-label { font-size: 0.7rem; margin-bottom: 6px; }
+  .section-label {
+    color: var(--muted); font-size: 0.78rem; font-weight: 700;
+    margin: 0 0 8px;
+  }
+  .article-body h2 {
+    margin: 18px 0 8px; font-size: 1.02rem; font-weight: 720;
+    color: #ffd28a;
+  }
+  .article-body h2:first-child { margin-top: 0; }
+  .article-body p {
+    margin: 0 0 12px; color: var(--text); font-size: 0.92rem;
+  }
+  .article-body p:last-child { margin-bottom: 0; }
+  .phases { margin: 0; padding: 0; list-style: none; }
+  .phases li {
+    border-left: 2px solid rgba(243,156,18,0.35);
+    padding: 6px 0 6px 12px; margin-bottom: 6px;
+  }
+  .phases .pdate { color: var(--muted); font-size: 0.75rem; font-weight: 650; }
+  .phases .ptitle { font-weight: 700; font-size: 0.88rem; margin: 2px 0; }
+  .phases .pnote { color: var(--muted); font-size: 0.8rem; }
+  .sources { list-style: none; margin: 0; padding: 0; }
+  .sources li {
+    margin-bottom: 8px; padding: 10px 12px;
+    background: var(--card2); border-radius: 10px;
+    border: 1px solid var(--border);
+  }
+  .sources a { font-weight: 650; font-size: 0.88rem; word-break: break-word; }
+  .sources .url {
+    display: block; color: var(--muted); font-size: 0.72rem;
+    margin-top: 4px; word-break: break-all;
+  }
+  .sources .why { display: block; color: var(--muted); font-size: 0.78rem; margin-top: 4px; }
+  .footer {
+    margin-top: 22px; padding: 12px; color: var(--muted); font-size: 0.72rem;
+    border-top: 1px solid var(--border); text-align: center;
+  }
+  .footer a { color: var(--muted); }
+  .learn-list { margin: 0; padding: 0 0 0 18px; }
+  .learn-list li { margin-bottom: 8px; font-size: 0.9rem; color: var(--text); }
+  .learn-again {
+    margin-top: 12px; padding-top: 10px;
+    border-top: 1px solid var(--border);
+    color: var(--muted); font-size: 0.85rem;
+  }
+  .learn-again strong { color: #ffd28a; font-weight: 700; }
+  .similar-list { list-style: none; margin: 0; padding: 0; }
+  .similar-list li {
+    margin-bottom: 8px; padding: 10px 12px;
+    background: var(--card2); border-radius: 10px;
+    border: 1px solid var(--border);
+  }
+  .similar-list a { font-weight: 650; font-size: 0.88rem; }
+  .similar-list .sdate { color: var(--muted); font-size: 0.75rem; font-weight: 650; margin-bottom: 2px; }
+  .angle-inline {
+    margin-top: 12px; padding-top: 10px;
+    border-top: 1px solid var(--border);
+  }
+  .angle-inline .alabel {
+    color: #ffd28a; font-size: 0.78rem; font-weight: 700; margin: 8px 0 2px;
+  }
+  .angle-inline p { margin: 0 0 6px; font-size: 0.88rem; color: var(--text); }
+  .angle-block {
+    margin-bottom: 10px; padding: 10px 12px;
+    background: var(--card2); border-radius: 10px;
+    border: 1px solid var(--border);
+  }
+  .angle-block .alabel {
+    color: #ffd28a; font-size: 0.78rem; font-weight: 700; margin-bottom: 4px;
+  }
+  .angle-block p { margin: 0; font-size: 0.88rem; color: var(--text); }
+
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header class="hero">
+    <div class="meta-row">
+      <span class="chip btctag">BTC</span>
+      <span class="chip equity">증시</span>
+      <span class="chip">2026-12-17</span>
+      <span class="chip sev-mid">중요도 중간</span>
+    </div>
+    <h1>미국 증시 급반등(나스닥 +4.14% · S&amp;P +3.19%) · AI 반도체 랠리, 유가 +4%</h1>
+    <p class="sub">미국 시간 12월 17일(목) 뉴욕증시가 AI 반도체주 급등에 힘입어 큰 폭으로 반등했다. 나스닥 종합은 +4.14%(+971.68포인트) 24,420.18, S&amp;P 500은 +3.19%(+222.52포인트) 7,196.60(올해 두 번째로 큰 하루 상승), 다우는 +2.21%(+1,057.37포인트) 48,973.79로 마감했다. 엔비디아(+11.9%)와 AMD(약 +12%)가 급등하며 반도체 ETF(SOXX)도 +8.7% 뛰었다. 다만 장 마감 후 실적을 발표한 마이크론은 매출·이익 예상치 상회에도 수출통제·중국 수요 둔화 우려로 시간 외에서 6% 넘게 밀렸다. 같은 날 중동 유조선 최소 8척 피격 소식에 브렌트유($89.66)와 WTI($81.51)도 약 4% 급등했다.</p>
+    <nav class="nav-links" aria-label="페이지 이동">
+      <a href="../index.html">대시보드</a>
+      <a class="btc" href="../chart.html">BTC 차트</a>
+      <a class="shib" href="../shib.html">SHIB 비교</a>
+    </nav>
+  </header>
+
+
+  <section class="card">
+    <div class="section-label">비슷한 과거 상황</div>
+    <ul class="similar-list"><li><div class="sdate">2026-12-10</div><a href="us-stocks-3pct-selloff-cpi-ai-financing-dec-2026.html">미국 증시 3% 안팎 급락(다우 −1,586p) · 물가·AI 자금 조달 우려</a></li><li><div class="sdate">2026-12-04</div><a href="nasdaq-selloff-nvda-10q-delay-dec-2026.html">나스닥 −2.4% · 엔비디아 10-Q 지연(‘중대한 취약점’), NVDA −7.8%</a></li><li><div class="sdate">2026-12-11</div><a href="kospi-5pct-selloff-ai-financing-dec-2026.html">코스피 −5.36% 급락(5,064.32 마감) · 매도 사이드카 발동, AI 자금 조달 우려</a></li></ul>
+  </section>
+  <article class="card article-body">
+    <div class="section-label">자세히 읽기</div>
+    <h2>배경</h2>
+<p>12월 초 미국 증시는 연준 금리 인상(12월 9일), 근원 물가 부담, 엔비디아 10-Q 지연 및 AI 데이터센터 자금 조달 우려(12월 4일·10일 별도 마커)로 여러 차례 급락했습니다.</p>
+<h2>무슨 일</h2>
+<p>미국 시간 12월 17일(목) AI 반도체주를 중심으로 강한 반발 매수세가 유입되며 뉴욕증시가 이틀째 크게 올랐습니다. 엔비디아(+11.9%)와 AMD(약 +12%)가 급등했고 반도체 ETF(SOXX)가 +8.7% 뛰었습니다. 같은 날 이란이 하루 새 중동 유조선 최소 8척을 공격했다는 소식에 국제유가가 약 4% 급등(브렌트 $89.66, WTI $81.51)하고 미 국채금리 부담이 이어졌지만, 정규장에서는 기술주 매수세가 시장을 끌어올렸습니다.</p>
+<h2>시장·가격에 미친 영향</h2>
+<p>정규장 종가 기준 S&amp;P 500은 +3.19%(+222.52포인트) 7,196.60으로 올해 두 번째로 큰 하루 상승을 기록했고, 나스닥 종합은 +4.14%(+971.68포인트) 24,420.18, 다우는 +2.21%(+1,057.37포인트) 48,973.79로 마감했습니다(AP·로이터). 다만 장 마감 후 실적을 낸 마이크론은 매출·EPS가 예상치를 웃돌았음에도 수출통제와 중국 수요 약세, 데이터센터 자금 우려를 언급하며 시간 외에서 6% 넘게 하락했습니다.</p>
+  </article>
+
+  <section class="card takeaway">
+    <div class="section-label">이 사건에서 배울 점</div>
+    <ul class="learn-list"><li>급락 뒤에는 악재(유가 +4%, 고금리)가 남아 있어도 반도체·AI 대형주를 중심으로 하루 +3~4%대 강한 되돌림(반발 매수)이 나올 수 있습니다.</li><li>정규장 급등과 장 마감 후 실적 반응(마이크론 시간 외 하락)은 다르게 움직일 수 있어, 다음 거래일 반도체·기술주 흐름이 이어지는지 확인해야 합니다.</li><li>중동 유조선 피격 같은 지정학 충격이 유가를 밀어 올리면 인플레이션·금리 우려가 다시 살아날 수 있어 증시 랠리의 지속성을 제약하는 변수가 됩니다.</li></ul>
+    <div class="learn-again"><strong>비슷한 일이 또 오면</strong> 미국 증시가 하루 +3~4%대 급반등할 때는 ① 반도체·빅테크 편중 상승인지 시장 전반 반등인지 확인하고, ② 같은 날 유가·국채금리 같은 거시 변수가 진정됐는지 아니면 반대로 뛰었는지 대조하며, ③ 장 마감 후 주요 기업 실적(가이던스) 반응을 함께 보세요.</div>
+    <div class="angle-inline"><div class="section-label" style="margin-top:4px;">여러 각도로 보기</div><div class="alabel">가격 · 시장 분위기</div><p>나스닥 +4.14%(24,420.18), S&amp;P 500 +3.19%(7,196.60), 다우 +2.21%(48,973.79, +1,057.37p). 엔비디아 +11.9%, AMD 약 +12%, SOXX +8.7%. 브렌트유 $89.66(+4%), WTI $81.51(+4%).</p><div class="alabel">뉴스 · 규제</div><p>AI 반도체주 이틀째 급등 랠리. 장 마감 후 마이크론은 매출·이익 예상치 상회에도 수출통제·중국 수요 둔화 우려로 시간 외 −6%대. 이란의 하루 최소 8척 유조선 공격으로 중동 원유 공급 우려 재점화.</p><div class="alabel">직접 이슈 vs 간접 영향</div><p>시바 단독 촉매는 없습니다. 미국 증시 대형 반등(+3~4%)과 중동 유가 급등(+4%)이 동시에 발생한 거시 위험선호·지정학 변동성 구간입니다.</p></div>
+  </section>
+
+  <section class="card">
+    <div class="section-label">그때와 지금 · 비슷한 사건과의 차이</div>
+    <p style="margin:0;font-size:0.9rem;">일주일 전인 12월 10일에는 연준 금리 인상 직후 물가와 AI 자금 조달 우려로 다우 −3.13%, S&amp;P 500 −2.91%, 나스닥 −3.03% 급락했습니다. 12월 17일에는 정반대로 AI 반도체주가 급등하며 S&amp;P 500 +3.19%, 나스닥 +4.14%, 다우 +1,057포인트의 큰 반등이 나왔습니다. 다만 같은 날 중동 유조선 피격으로 유가가 4% 뛰고, 장 마감 후 마이크론이 시간 외에서 밀린 점은 변동성이 완전히 가라앉지 않았음을 보여 줍니다.</p>
+  </section>
+
+
+  <section class="card demoted">
+    <div class="section-label">출처 · 더 읽어볼 자료</div>
+    <ul class="sources"><li><a href="https://apnews.com/article/wall-street-stocks-dow-nasdaq-b2472dc7c7411c261a8b7c7834f58d33" target="_blank" rel="noopener noreferrer">AP — How major US stock indexes fared Thursday 12/17/2026</a><span class="why">3대 지수 정확한 종가와 상승 폭을 공식 집계로 확인할 수 있습니다.</span><span class="url">https://apnews.com/article/wall-street-stocks-dow-nasdaq-b2472dc7c7411c261a8b7c7834f58d33</span></li><li><a href="https://www.investing.com/news/economy-news/wall-st-futures-rise-as-chips-extend-rally-micron-results-awaited-5092050" target="_blank" rel="noopener noreferrer">Reuters — Stocks surge, Nasdaq leaps more than 4% as tech powers rally</a><span class="why">엔비디아·AMD·반도체 ETF 급등 배경과 업종별 흐름을 정리했습니다.</span><span class="url">https://www.investing.com/news/economy-news/wall-st-futures-rise-as-chips-extend-rally-micron-results-awaited-5092050</span></li><li><a href="https://www.investing.com/news/commodities-news/oil-prices-rise-as-middle-east-tanker-attacks-revive-supply-concerns-5091414" target="_blank" rel="noopener noreferrer">Reuters — Oil prices settle up 4% as Middle East tanker attacks fan supply concerns</a><span class="why">중동 유조선 피격과 브렌트·WTI 유가 상승 배경을 확인할 수 있습니다.</span><span class="url">https://www.investing.com/news/commodities-news/oil-prices-rise-as-middle-east-tanker-attacks-revive-supply-concerns-5091414</span></li><li><a href="https://www.investing.com/news/stock-market-news/micron-forecasts-secondquarter-revenue-above-estimates-on-steady-memory-chip-demand-5093496" target="_blank" rel="noopener noreferrer">Reuters via Investing.com — Micron flags pressure on chip demand from export controls, China weakness</a><span class="url">https://www.investing.com/news/stock-market-news/micron-forecasts-secondquarter-revenue-above-estimates-on-steady-memory-chip-demand-5093496</span></li><li><a href="https://x.com/LucyMints/status/2133690529410117958" target="_blank" rel="noopener noreferrer">LucyMints on X — 뉴욕증시 AI 반도체주 급등 랠리(나스닥 +4.1%, 엔비디아·AMD 11%대)</a><span class="url">https://x.com/LucyMints/status/2133690529410117958</span></li><li><a href="https://x.com/LucyMints/status/2133692076474937438" target="_blank" rel="noopener noreferrer">LucyMints on X — 국제유가 중동 유조선 최소 8척 피격에 4% 급등</a><span class="url">https://x.com/LucyMints/status/2133692076474937438</span></li></ul>
+  </section>
+
+  <footer class="footer">
+    숫자·날짜·주장은 위 출처와 바이낸스 공개 가격 CSV에만 기반합니다. 출처에 없는 내용은 적지 않았습니다. 투자 조언이 아닙니다.
+    <div style="margin-top:8px;"><a href="https://github.com/imsukmin/shib-watch-site" target="_blank" rel="noopener">GitHub</a></div>
+  </footer>
+</div>
+</body>
+</html>

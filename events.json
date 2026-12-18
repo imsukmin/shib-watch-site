@@ -1,9 +1,9 @@
 {
-  "generated_at_kst": "2026-12-11 18:34",
+  "generated_at_kst": "2026-12-18 09:17",
   "timezone_note": "Event dates are calendar dates as reported (mostly US/ME/Asia news days). Chart overlays use UTC midnight of start/end unless noted. Prices come only from Binance klines CSV — never invented.",
   "data_choice": "Chart uses daily (1d) candles for 2017-08-17 → 2026-09-27 (~3.3k points) with rangeslider. Full-span hourly (~75k) would make Plotly HTML too heavy; hourly CSV kept for recent 1y (btc_usdt_1h_recent.csv) and original 2026 window (btc_usdt_1h.csv).",
   "hormuz_blockade_verdict": "NO single official 'Hormuz permanently sealed to all shipping' event; YES severe multi-month disruption from 2026-02-28 with Iranian transit warnings/attacks and a US naval blockade of Iranian ports. Traffic fell from ~125/day prewar to single digits at times in September 2026.",
-  "event_count": 132,
+  "event_count": 133,
   "events": [
     {
       "id": "bitcoin-whitepaper-2008",
@@ -7576,9 +7576,10 @@
         "us-equity-ai-selloff-nov-2026",
         "spx-correction-nvda-sec-nov-2026",
         "nasdaq-selloff-nvda-10q-delay-dec-2026",
-        "kospi-5pct-selloff-ai-financing-dec-2026"
+        "kospi-5pct-selloff-ai-financing-dec-2026",
+        "us-stocks-nasdaq-4pct-chip-rally-dec-2026"
       ],
-      "then_vs_now_ko": "11월 5일은 AI 규제 우려로 나스닥이 −5.5%, 11월 20일은 SEC 조사 보도로 S&P 500이 −3.7% 내리며 조정에 들어간 날이었습니다. 이번 12월 10일은 하락 폭은 그보다 작지만(S&P −2.91%), 전날 연준의 두 번째 금리 인상과 근원 물가 부담이라는 ‘금리’ 걱정에 데이터센터 자금 조달 문제라는 ‘AI 투자’ 걱정이 겹쳤다는 점이 다릅니다. 12월 4일 엔비디아 10-Q 지연 때(나스닥 −2.37%)보다는 더 크게 내렸습니다. 비트코인은 12월 5일 $40,832 저점 뒤 $48,000대까지 되돌린 상태에서 정규장 동안 약 −2.1% 밀렸습니다. 다음 날인 12월 11일 한국 코스피는 같은 AI 자금 조달 우려로 −5.36% 내린 5,064.32로 마감했고 매도 사이드카가 발동됐으며, 그 구간은 별도 마커로 적어 두었습니다.",
+      "then_vs_now_ko": "11월 5일은 AI 규제 우려로 나스닥이 −5.5%, 11월 20일은 SEC 조사 보도로 S&P 500이 −3.7% 내리며 조정에 들어간 날이었습니다. 이번 12월 10일은 하락 폭은 그보다 작지만(S&P −2.91%), 전날 연준의 두 번째 금리 인상과 근원 물가 부담이라는 ‘금리’ 걱정에 데이터센터 자금 조달 문제라는 ‘AI 투자’ 걱정이 겹쳤다는 점이 다릅니다. 12월 4일 엔비디아 10-Q 지연 때(나스닥 −2.37%)보다는 더 크게 내렸습니다. 비트코인은 12월 5일 $40,832 저점 뒤 $48,000대까지 되돌린 상태에서 정규장 동안 약 −2.1% 밀렸습니다. 다음 날인 12월 11일 한국 코스피는 같은 AI 자금 조달 우려로 −5.36% 내린 5,064.32로 마감했고 매도 사이드카가 발동됐으며, 그 구간은 별도 마커로 적어 두었습니다. 일주일 뒤인 12월 17일(미국 시간)에는 AI 반도체주 급등으로 나스닥 +4.14%, S&P 500 +3.19%, 다우 +1,057포인트의 큰 반등이 나왔고, 그 구간은 별도 마커로 적어 두었습니다.",
       "angles_ko": {
         "price_market": "다우 −3.13%(49,148.59), S&P 500 −2.91%(7,046.57), 나스닥 −3.03%(23,334.34), VIX 26.23. 바이낸스 BTC 정규장 $48,357 → $47,337(약 −2.1%, 저점 01:02 $47,182), 장 마감 뒤 08:00 $46,693. SHIB 정규장 0.00000330 → 0.00000324(약 −1.8%).",
         "news_reg": "연준 12월 9일 +0.25%p 인상(4.00~4.25%, 2027년 추가 인상 시사), 11월 CPI 전월 대비 −0.1%·연 3.7%, 근원 +0.2%·연 2.9%. 엔스케일의 앤트로픽 연계 데이터센터 공사 중단(자금 조달). 다음 연준 회의(1월)의 금리 결정과 데이터센터 자금 소식을 확인하세요.",
@@ -7673,6 +7674,79 @@
           "title": "연합뉴스 — 코스피 장초반 4%대 급락…유가증권시장 매도 사이드카 발동",
           "url": "https://www.yna.co.kr/view/AKR20261211037851008",
           "why_ko": "사이드카 발동 시각과 조건을 확인할 수 있습니다."
+        }
+      ],
+      "pre_chart": null
+    },
+    {
+      "id": "us-stocks-nasdaq-4pct-chip-rally-dec-2026",
+      "title_ko": "미국 증시 급반등(나스닥 +4.14% · S&P +3.19%) · AI 반도체 랠리, 유가 +4%",
+      "title_en": "US stocks surge (Nasdaq +4.14%, S&P 500 +3.19%, Dow +1,057p) on AI chip rally; oil jumps 4%",
+      "start": "2026-12-17",
+      "end": "2026-12-17",
+      "category": "equity",
+      "severity": 4,
+      "summary_ko": "미국 시간 12월 17일(목) 뉴욕증시가 AI 반도체주 급등에 힘입어 큰 폭으로 반등했다. 나스닥 종합은 +4.14%(+971.68포인트) 24,420.18, S&P 500은 +3.19%(+222.52포인트) 7,196.60(올해 두 번째로 큰 하루 상승), 다우는 +2.21%(+1,057.37포인트) 48,973.79로 마감했다. 엔비디아(+11.9%)와 AMD(약 +12%)가 급등하며 반도체 ETF(SOXX)도 +8.7% 뛰었다. 다만 장 마감 후 실적을 발표한 마이크론은 매출·이익 예상치 상회에도 수출통제·중국 수요 둔화 우려로 시간 외에서 6% 넘게 밀렸다. 같은 날 중동 유조선 최소 8척 피격 소식에 브렌트유($89.66)와 WTI($81.51)도 약 4% 급등했다.",
+      "sources": [
+        {
+          "title": "AP — How major US stock indexes fared Thursday 12/17/2026 (S&P 500 +3.19% 7,196.60, Nasdaq +4.14% 24,420.18, Dow +2.21% 48,973.79)",
+          "url": "https://apnews.com/article/wall-street-stocks-dow-nasdaq-b2472dc7c7411c261a8b7c7834f58d33"
+        },
+        {
+          "title": "Reuters via Investing.com — Stocks surge, Nasdaq leaps more than 4% as tech powers rally (Nvidia +11.9%, AMD ~+12%, SOXX +8.7%)",
+          "url": "https://www.investing.com/news/economy-news/wall-st-futures-rise-as-chips-extend-rally-micron-results-awaited-5092050"
+        },
+        {
+          "title": "Reuters via Investing.com — Micron flags pressure on chip demand from export controls, China weakness",
+          "url": "https://www.investing.com/news/stock-market-news/micron-forecasts-secondquarter-revenue-above-estimates-on-steady-memory-chip-demand-5093496"
+        },
+        {
+          "title": "Reuters via Investing.com — Oil prices settle up 4% as Middle East tanker attacks fan supply concerns (Brent $89.66, WTI $81.51)",
+          "url": "https://www.investing.com/news/commodities-news/oil-prices-rise-as-middle-east-tanker-attacks-revive-supply-concerns-5091414"
+        },
+        {
+          "title": "LucyMints on X — 뉴욕증시 AI 반도체주 급등 랠리(나스닥 +4.1%, 엔비디아·AMD 11%대)",
+          "url": "https://x.com/LucyMints/status/2133690529410117958"
+        },
+        {
+          "title": "LucyMints on X — 국제유가 중동 유조선 최소 8척 피격에 4% 급등",
+          "url": "https://x.com/LucyMints/status/2133692076474937438"
+        }
+      ],
+      "phases": [],
+      "body_ko": "배경\n12월 초 미국 증시는 연준 금리 인상(12월 9일), 근원 물가 부담, 엔비디아 10-Q 지연 및 AI 데이터센터 자금 조달 우려(12월 4일·10일 별도 마커)로 여러 차례 급락했습니다.\n\n무슨 일\n미국 시간 12월 17일(목) AI 반도체주를 중심으로 강한 반발 매수세가 유입되며 뉴욕증시가 이틀째 크게 올랐습니다. 엔비디아(+11.9%)와 AMD(약 +12%)가 급등했고 반도체 ETF(SOXX)가 +8.7% 뛰었습니다. 같은 날 이란이 하루 새 중동 유조선 최소 8척을 공격했다는 소식에 국제유가가 약 4% 급등(브렌트 $89.66, WTI $81.51)하고 미 국채금리 부담이 이어졌지만, 정규장에서는 기술주 매수세가 시장을 끌어올렸습니다.\n\n시장·가격에 미친 영향\n정규장 종가 기준 S&P 500은 +3.19%(+222.52포인트) 7,196.60으로 올해 두 번째로 큰 하루 상승을 기록했고, 나스닥 종합은 +4.14%(+971.68포인트) 24,420.18, 다우는 +2.21%(+1,057.37포인트) 48,973.79로 마감했습니다(AP·로이터). 다만 장 마감 후 실적을 낸 마이크론은 매출·EPS가 예상치를 웃돌았음에도 수출통제와 중국 수요 약세, 데이터센터 자금 우려를 언급하며 시간 외에서 6% 넘게 하락했습니다.",
+      "learn_points_ko": [
+        "급락 뒤에는 악재(유가 +4%, 고금리)가 남아 있어도 반도체·AI 대형주를 중심으로 하루 +3~4%대 강한 되돌림(반발 매수)이 나올 수 있습니다.",
+        "정규장 급등과 장 마감 후 실적 반응(마이크론 시간 외 하락)은 다르게 움직일 수 있어, 다음 거래일 반도체·기술주 흐름이 이어지는지 확인해야 합니다.",
+        "중동 유조선 피격 같은 지정학 충격이 유가를 밀어 올리면 인플레이션·금리 우려가 다시 살아날 수 있어 증시 랠리의 지속성을 제약하는 변수가 됩니다."
+      ],
+      "learn_if_again_ko": "미국 증시가 하루 +3~4%대 급반등할 때는 ① 반도체·빅테크 편중 상승인지 시장 전반 반등인지 확인하고, ② 같은 날 유가·국채금리 같은 거시 변수가 진정됐는지 아니면 반대로 뛰었는지 대조하며, ③ 장 마감 후 주요 기업 실적(가이던스) 반응을 함께 보세요.",
+      "similar_event_ids": [
+        "us-stocks-3pct-selloff-cpi-ai-financing-dec-2026",
+        "nasdaq-selloff-nvda-10q-delay-dec-2026",
+        "kospi-5pct-selloff-ai-financing-dec-2026"
+      ],
+      "then_vs_now_ko": "일주일 전인 12월 10일에는 연준 금리 인상 직후 물가와 AI 자금 조달 우려로 다우 −3.13%, S&P 500 −2.91%, 나스닥 −3.03% 급락했습니다. 12월 17일에는 정반대로 AI 반도체주가 급등하며 S&P 500 +3.19%, 나스닥 +4.14%, 다우 +1,057포인트의 큰 반등이 나왔습니다. 다만 같은 날 중동 유조선 피격으로 유가가 4% 뛰고, 장 마감 후 마이크론이 시간 외에서 밀린 점은 변동성이 완전히 가라앉지 않았음을 보여 줍니다.",
+      "angles_ko": {
+        "price_market": "나스닥 +4.14%(24,420.18), S&P 500 +3.19%(7,196.60), 다우 +2.21%(48,973.79, +1,057.37p). 엔비디아 +11.9%, AMD 약 +12%, SOXX +8.7%. 브렌트유 $89.66(+4%), WTI $81.51(+4%).",
+        "news_reg": "AI 반도체주 이틀째 급등 랠리. 장 마감 후 마이크론은 매출·이익 예상치 상회에도 수출통제·중국 수요 둔화 우려로 시간 외 −6%대. 이란의 하루 최소 8척 유조선 공격으로 중동 원유 공급 우려 재점화.",
+        "shib_vs_btc_macro": "시바 단독 촉매는 없습니다. 미국 증시 대형 반등(+3~4%)과 중동 유가 급등(+4%)이 동시에 발생한 거시 위험선호·지정학 변동성 구간입니다."
+      },
+      "further_reading": [
+        {
+          "title": "AP — How major US stock indexes fared Thursday 12/17/2026",
+          "url": "https://apnews.com/article/wall-street-stocks-dow-nasdaq-b2472dc7c7411c261a8b7c7834f58d33",
+          "why_ko": "3대 지수 정확한 종가와 상승 폭을 공식 집계로 확인할 수 있습니다."
+        },
+        {
+          "title": "Reuters — Stocks surge, Nasdaq leaps more than 4% as tech powers rally",
+          "url": "https://www.investing.com/news/economy-news/wall-st-futures-rise-as-chips-extend-rally-micron-results-awaited-5092050",
+          "why_ko": "엔비디아·AMD·반도체 ETF 급등 배경과 업종별 흐름을 정리했습니다."
+        },
+        {
+          "title": "Reuters — Oil prices settle up 4% as Middle East tanker attacks fan supply concerns",
+          "url": "https://www.investing.com/news/commodities-news/oil-prices-rise-as-middle-east-tanker-attacks-revive-supply-concerns-5091414",
+          "why_ko": "중동 유조선 피격과 브렌트·WTI 유가 상승 배경을 확인할 수 있습니다."
         }
       ],
       "pre_chart": null
